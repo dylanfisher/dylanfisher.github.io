@@ -39,13 +39,15 @@ films whose Letterboxd and Radarr titles differ; add those to `ALIASES` in the s
 ### Music
 
 `/music/` lists artists and albums (no songs) from the music library. Rather than walking the
-volume, it reads Swinsian's local SQLite library, which already holds every track's tags:
+volume, it reads music-player's local SQLite library, which already holds every track's tags:
 
 `bin/music/generate`
 
 Artists and albums are grouped by their folders under `/Volumes/music/library/<Artist>/<Album>/`
-(the stale `/Volumes/music-1` mount alias is treated as the same volume). Tags supply album
-titles, years and genres. An album counts as "tagged" when every track has a Grouping (the label),
-which is exactly Swinsian's "- Tagged" smart playlist. The full genre tag is kept per album; the
-genre filter uses its first segment ("Electronic - Dub Techno" → "Electronic"). Writes
-`_data/music.json`; commit it. Override the database path with `SWINSIAN_DB` or the first argument.
+(a stale mount alias such as `/Volumes/music-1` is treated as the same volume). Tags supply album
+titles, years and genres. Labels come from Publisher (else Grouping). An album counts as "tagged" when every track has a
+Discogs release ID.
+The full genre tag is kept per album; the genre filter uses its first segment
+("Electronic - Dub Techno" → "Electronic"). Writes `_data/music.json`; commit it. Override the
+database path (`~/Library/Application Support/MusicPlayer/library.sqlite`) with `MUSIC_PLAYER_DB`
+or the first argument.
