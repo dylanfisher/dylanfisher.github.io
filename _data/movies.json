@@ -1,16 +1,24 @@
 {
-  "generated_at": "2026-09-21",
-  "count": 591,
-  "total_bytes": 27589800550759,
-  "total_tb": 27.6,
+  "generated_at": "2026-12-01",
+  "count": 629,
+  "total_bytes": 30125007137707,
+  "total_tb": 30.1,
   "directors": [
     {
+      "name": "David Cronenberg",
+      "count": 15
+    },
+    {
       "name": "Hayao Miyazaki",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Paul Thomas Anderson",
       "count": 10
+    },
+    {
+      "name": "Brian De Palma",
+      "count": 9
     },
     {
       "name": "Martin Scorsese",
@@ -37,19 +45,19 @@
       "count": 8
     },
     {
-      "name": "Brian De Palma",
-      "count": 7
-    },
-    {
       "name": "John Woo",
       "count": 7
     },
     {
-      "name": "Andrei Tarkovsky",
+      "name": "Stanley Kubrick",
+      "count": 7
+    },
+    {
+      "name": "Abel Ferrara",
       "count": 6
     },
     {
-      "name": "David Cronenberg",
+      "name": "Andrei Tarkovsky",
       "count": 6
     },
     {
@@ -61,7 +69,11 @@
       "count": 6
     },
     {
-      "name": "Stanley Kubrick",
+      "name": "Michael Mann",
+      "count": 6
+    },
+    {
+      "name": "Quentin Tarantino",
       "count": 6
     },
     {
@@ -77,6 +89,10 @@
       "count": 5
     },
     {
+      "name": "Christopher Nolan",
+      "count": 5
+    },
+    {
       "name": "David Lynch",
       "count": 5
     },
@@ -89,24 +105,12 @@
       "count": 5
     },
     {
-      "name": "Michael Mann",
-      "count": 5
-    },
-    {
       "name": "Osamu Dezaki",
       "count": 5
     },
     {
-      "name": "Quentin Tarantino",
+      "name": "Wong Kar-wai",
       "count": 5
-    },
-    {
-      "name": "Wong Kar-Wai",
-      "count": 5
-    },
-    {
-      "name": "Abel Ferrara",
-      "count": 4
     },
     {
       "name": "Alejandro G. Iñárritu",
@@ -125,15 +129,15 @@
       "count": 4
     },
     {
-      "name": "Christopher Nolan",
-      "count": 4
-    },
-    {
       "name": "David Fincher",
       "count": 4
     },
     {
       "name": "Ethan Coen",
+      "count": 4
+    },
+    {
+      "name": "Francis Ford Coppola",
       "count": 4
     },
     {
@@ -182,6 +186,10 @@
     },
     {
       "name": "Hajime Kamegaki",
+      "count": 3
+    },
+    {
+      "name": "Johnnie To",
       "count": 3
     },
     {
@@ -253,10 +261,6 @@
       "count": 2
     },
     {
-      "name": "Francis Ford Coppola",
-      "count": 2
-    },
-    {
       "name": "Fritz Lang",
       "count": 2
     },
@@ -301,10 +305,6 @@
       "count": 2
     },
     {
-      "name": "Johnnie To",
-      "count": 2
-    },
-    {
       "name": "Jonathan Demme",
       "count": 2
     },
@@ -325,6 +325,10 @@
       "count": 2
     },
     {
+      "name": "Kuei Chih-hung",
+      "count": 2
+    },
+    {
       "name": "Lana Wachowski",
       "count": 2
     },
@@ -338,6 +342,10 @@
     },
     {
       "name": "Masaki Kobayashi",
+      "count": 2
+    },
+    {
+      "name": "Nicholas Ray",
       "count": 2
     },
     {
@@ -369,11 +377,19 @@
       "count": 2
     },
     {
+      "name": "Sergio Corbucci",
+      "count": 2
+    },
+    {
       "name": "Sergio Leone",
       "count": 2
     },
     {
       "name": "Shigeyuki Miya",
+      "count": 2
+    },
+    {
+      "name": "Sofia Coppola",
       "count": 2
     },
     {
@@ -401,7 +417,7 @@
       "count": 2
     },
     {
-      "name": "Tony Ching Siu-Tung",
+      "name": "Tony Ching Siu-tung",
       "count": 2
     },
     {
@@ -441,7 +457,7 @@
       "count": 1
     },
     {
-      "name": "Alan Mak Siu-Fai",
+      "name": "Alan Mak Siu-fai",
       "count": 1
     },
     {
@@ -457,19 +473,19 @@
       "count": 1
     },
     {
+      "name": "Andrei Zvyagintsev",
+      "count": 1
+    },
+    {
       "name": "Andrew Dominik",
       "count": 1
     },
     {
-      "name": "Andrew Lau Wai-Keung",
+      "name": "Andrew Lau Wai-keung",
       "count": 1
     },
     {
       "name": "Andrew R. Jones",
-      "count": 1
-    },
-    {
-      "name": "Andrey Zvyagintsev",
       "count": 1
     },
     {
@@ -514,6 +530,10 @@
     },
     {
       "name": "Bi Gan",
+      "count": 1
+    },
+    {
+      "name": "Bill Kroyer",
       "count": 1
     },
     {
@@ -566,6 +586,10 @@
     },
     {
       "name": "Chloé Zhao",
+      "count": 1
+    },
+    {
+      "name": "Chris Appelhans",
       "count": 1
     },
     {
@@ -678,6 +702,10 @@
     },
     {
       "name": "Ernst Lubitsch",
+      "count": 1
+    },
+    {
+      "name": "F. W. Murnau",
       "count": 1
     },
     {
@@ -833,6 +861,10 @@
       "count": 1
     },
     {
+      "name": "Jay Roach",
+      "count": 1
+    },
+    {
       "name": "Jean-Pierre Jeunet",
       "count": 1
     },
@@ -841,7 +873,7 @@
       "count": 1
     },
     {
-      "name": "Jeffrey Lau Chun-Wai",
+      "name": "Jeffrey Lau Chun-wai",
       "count": 1
     },
     {
@@ -989,6 +1021,10 @@
       "count": 1
     },
     {
+      "name": "Kitao Sakurai",
+      "count": 1
+    },
+    {
       "name": "Kiyotaka Oshiyama",
       "count": 1
     },
@@ -997,19 +1033,19 @@
       "count": 1
     },
     {
+      "name": "Koji Morimoto",
+      "count": 1
+    },
+    {
       "name": "Kristoffer Borgli",
       "count": 1
     },
     {
-      "name": "Kuei Chih-Hung",
+      "name": "Lam Ngai-chai",
       "count": 1
     },
     {
-      "name": "Kōji Morimoto",
-      "count": 1
-    },
-    {
-      "name": "Lam Nai-Choi",
+      "name": "Lance Oppenheim",
       "count": 1
     },
     {
@@ -1062,6 +1098,10 @@
     },
     {
       "name": "Lynne Ramsay",
+      "count": 1
+    },
+    {
+      "name": "Maggie Kang",
       "count": 1
     },
     {
@@ -1169,15 +1209,19 @@
       "count": 1
     },
     {
+      "name": "Nathan Fielder",
+      "count": 1
+    },
+    {
+      "name": "Neil Jordan",
+      "count": 1
+    },
+    {
       "name": "Neil Marshall",
       "count": 1
     },
     {
       "name": "Nicholas de Pencier",
-      "count": 1
-    },
-    {
-      "name": "Nicholas Ray",
       "count": 1
     },
     {
@@ -1218,6 +1262,10 @@
     },
     {
       "name": "Pedro Almodóvar",
+      "count": 1
+    },
+    {
+      "name": "Peter Chan",
       "count": 1
     },
     {
@@ -1265,11 +1313,15 @@
       "count": 1
     },
     {
-      "name": "Raymond Lee Wai-Man",
+      "name": "Raymond Lee Wai-man",
       "count": 1
     },
     {
       "name": "René Laloux",
+      "count": 1
+    },
+    {
+      "name": "Richard Donner",
       "count": 1
     },
     {
@@ -1317,11 +1369,11 @@
       "count": 1
     },
     {
-      "name": "Satoshi Kon",
+      "name": "Sammo Hung Kam-bo",
       "count": 1
     },
     {
-      "name": "Sergio Corbucci",
+      "name": "Satoshi Kon",
       "count": 1
     },
     {
@@ -1345,6 +1397,10 @@
       "count": 1
     },
     {
+      "name": "Shozin Fukui",
+      "count": 1
+    },
+    {
       "name": "Shukou Murase",
       "count": 1
     },
@@ -1361,10 +1417,6 @@
       "count": 1
     },
     {
-      "name": "Sofia Coppola",
-      "count": 1
-    },
-    {
       "name": "Soji Yoshikawa",
       "count": 1
     },
@@ -1374,6 +1426,10 @@
     },
     {
       "name": "Stephen Frears",
+      "count": 1
+    },
+    {
+      "name": "Stephen Norrington",
       "count": 1
     },
     {
@@ -1437,6 +1493,10 @@
       "count": 1
     },
     {
+      "name": "Tony Ching",
+      "count": 1
+    },
+    {
       "name": "Tony Gilroy",
       "count": 1
     },
@@ -1481,6 +1541,10 @@
       "count": 1
     },
     {
+      "name": "Wes Craven",
+      "count": 1
+    },
+    {
       "name": "Wilson Yip",
       "count": 1
     },
@@ -1512,85 +1576,85 @@
   "genres": [
     {
       "name": "Drama",
-      "count": 359
-    },
-    {
-      "name": "Comedy",
-      "count": 144
-    },
-    {
-      "name": "Crime",
-      "count": 142
+      "count": 366
     },
     {
       "name": "Action",
-      "count": 140
+      "count": 151
+    },
+    {
+      "name": "Crime",
+      "count": 147
+    },
+    {
+      "name": "Comedy",
+      "count": 146
     },
     {
       "name": "Thriller",
-      "count": 125
+      "count": 135
     },
     {
       "name": "Adventure",
-      "count": 93
+      "count": 97
     },
     {
       "name": "Animation",
-      "count": 86
+      "count": 89
     },
     {
       "name": "Romance",
-      "count": 66
+      "count": 69
     },
     {
       "name": "Science Fiction",
-      "count": 61
+      "count": 68
     },
     {
       "name": "Fantasy",
-      "count": 58
+      "count": 67
+    },
+    {
+      "name": "Horror",
+      "count": 65
     },
     {
       "name": "Mystery",
       "count": 52
     },
     {
-      "name": "Horror",
-      "count": 49
-    },
-    {
       "name": "History",
-      "count": 41
+      "count": 42
     },
     {
       "name": "War",
-      "count": 32
+      "count": 34
+    },
+    {
+      "name": "Western",
+      "count": 23
     },
     {
       "name": "Documentary",
-      "count": 21
+      "count": 22
     },
     {
       "name": "TV Movie",
       "count": 21
     },
     {
-      "name": "Western",
-      "count": 21
-    },
-    {
       "name": "Family",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Music",
-      "count": 17
+      "count": 18
     }
   ],
   "decades": [
     {
       "name": 1920,
-      "count": 2
+      "count": 3
     },
     {
       "name": 1930,
@@ -1602,35 +1666,35 @@
     },
     {
       "name": 1950,
-      "count": 28
+      "count": 29
     },
     {
       "name": 1960,
-      "count": 31
+      "count": 32
     },
     {
       "name": 1970,
-      "count": 71
+      "count": 76
     },
     {
       "name": 1980,
-      "count": 91
+      "count": 98
     },
     {
       "name": 1990,
-      "count": 100
+      "count": 113
     },
     {
       "name": 2000,
-      "count": 110
+      "count": 114
     },
     {
       "name": 2010,
-      "count": 82
+      "count": 84
     },
     {
       "name": 2020,
-      "count": 67
+      "count": 71
     }
   ],
   "movies": [
@@ -1692,7 +1756,7 @@
       "plot": "Women enter and exit a science fiction author's life over the course of a few years after the author loses the woman he considers his one true love.",
       "tagline": "",
       "directors": [
-        "Wong Kar-Wai"
+        "Wong Kar-wai"
       ],
       "genres": [
         "Drama",
@@ -1703,7 +1767,7 @@
       "imdb_id": "tt0212712",
       "rating": 7.4,
       "poster": "/assets/images/movies/2046-2004.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/h3JAMIeywbzobkhu2rt3mQAwRR1.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/8ASGDbVRdK0UX71fV7oknkquS7k.jpg"
     },
     {
       "slug": "21-grams-2003",
@@ -1864,7 +1928,7 @@
       "imdb_id": "tt0053198",
       "rating": 8.0,
       "poster": "/assets/images/movies/the-400-blows-1959.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/cy7ymUaMEWRoig7LWXpfzaaw2vv.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/9w0Kk8Sleb4tkCFEUcvibMzaa16.jpg"
     },
     {
       "slug": "812-1963",
@@ -1910,6 +1974,30 @@
       "rating": 7.4,
       "poster": "/assets/images/movies/the-8-diagram-pole-fighter-1984.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/yq5f7SUW2ZxW6m6ahC9EujWLRfK.jpg"
+    },
+    {
+      "slug": "964-pinocchio-1991",
+      "title": "964 Pinocchio",
+      "sorttitle": "964 pinocchio",
+      "year": 1991,
+      "decade": 1990,
+      "runtime": 97,
+      "size": 36447057036,
+      "plot": "While wandering around Japan, defective sex cyborg Pinocchio encounters Kyoko, another amnesiac burdened with a terrible secret tied to her amnesia. Together, they strive to rebuild their lives in a world where memory has become obsolete.",
+      "tagline": "",
+      "directors": [
+        "Shozin Fukui"
+      ],
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "tmdb_id": "50162",
+      "imdb_id": "tt0225009",
+      "rating": 5.6,
+      "poster": "/assets/images/movies/964-pinocchio-1991.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/afDTi2MQuqwvx0UQlNtS3EhgrNP.jpg"
     },
     {
       "slug": "aachi-and-ssipak-2006",
@@ -2049,7 +2137,7 @@
       ],
       "tmdb_id": "2000",
       "imdb_id": "tt0068182",
-      "rating": 7.8,
+      "rating": 7.7,
       "poster": "/assets/images/movies/aguirre-the-wrath-of-god-1972.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/kfSZaOr9ApNR52gWKlpXHD0id0W.jpg"
     },
@@ -2098,7 +2186,7 @@
       "imdb_id": "tt0078748",
       "rating": 8.4,
       "poster": "/assets/images/movies/alien-1979.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/AmR3JG1VQVxU8TfAvljUhfSFUOx.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg"
     },
     {
       "slug": "aliens-1986",
@@ -2144,7 +2232,7 @@
       "imdb_id": "tt0078754",
       "rating": 7.8,
       "poster": "/assets/images/movies/all-that-jazz-1979.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/u218sykbUQIh6EWtTdJzguU5LcG.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/wQVkhFgKiej4XdEnTsrXU3isoK0.jpg"
     },
     {
       "slug": "the-alpinist-2021",
@@ -2190,7 +2278,7 @@
       "imdb_id": "tt0169547",
       "rating": 8.3,
       "poster": "/assets/images/movies/american-beauty-1999.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/2ndw55F40IkALzWyjCCza3M6nqM.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/kEA3iOrV1DpHQ3Z01Q28y2Qoc89.jpg"
     },
     {
       "slug": "amelie-2001",
@@ -2283,7 +2371,7 @@
       "imdb_id": "tt0357413",
       "rating": 7.1,
       "poster": "/assets/images/movies/anchorman-the-legend-of-ron-burgundy-2004.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/qWSI9Lpq8K4o1n9ZD9zUVD4Gds1.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/dyCvROLb24DQcLA1Bw1CGqhGzhu.jpg"
     },
     {
       "slug": "andrei-rublev-1966",
@@ -2321,7 +2409,7 @@
       "directors": [
         "Yoshiaki Kawajiri",
         "Shinichiro Watanabe",
-        "Kōji Morimoto",
+        "Koji Morimoto",
         "Mahiro Maeda",
         "Takeshi Koike",
         "Andrew R. Jones",
@@ -2359,7 +2447,7 @@
       "imdb_id": "tt28607951",
       "rating": 7.4,
       "poster": "/assets/images/movies/anora-2024.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/qvyOfwTC3qdbzkqdXWSSEMHtjBZ.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg"
     },
     {
       "slug": "anthropocene-the-human-epoch-2018",
@@ -2443,7 +2531,7 @@
       "plot": "Ouyang Feng is a heartbroken and cynical man who spends his days in the desert, connecting expert swordsmen with those seeking revenge and willing to pay for it. Throughout five seasons in exile, Ouyang spins tales of his clients' unrequited loves and unusual acts of bravery.",
       "tagline": "",
       "directors": [
-        "Wong Kar-Wai"
+        "Wong Kar-wai"
       ],
       "genres": [
         "Drama",
@@ -2503,6 +2591,29 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/3HvQ5PaxwQJEiRSZD5AyVuqEiNn.jpg"
     },
     {
+      "slug": "austin-powers-international-man-of-mystery-1997",
+      "title": "Austin Powers: International Man of Mystery",
+      "sorttitle": "austin powers international man of mystery",
+      "year": 1997,
+      "decade": 1990,
+      "runtime": 89,
+      "size": 62651885006,
+      "plot": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+      "tagline": "",
+      "directors": [
+        "Jay Roach"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "tmdb_id": "816",
+      "imdb_id": "tt0118655",
+      "rating": 7.0,
+      "poster": "/assets/images/movies/austin-powers-international-man-of-mystery-1997.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/wSm5McaHSAyOx4gGRYdlDHzj00y.jpg"
+    },
+    {
       "slug": "autumn-sonata-1978",
       "title": "Autumn Sonata",
       "sorttitle": "autumn sonata",
@@ -2516,8 +2627,7 @@
         "Ingmar Bergman"
       ],
       "genres": [
-        "Drama",
-        "Music"
+        "Drama"
       ],
       "tmdb_id": "12761",
       "imdb_id": "tt0077711",
@@ -2545,7 +2655,7 @@
       "imdb_id": "tt0449467",
       "rating": 7.4,
       "poster": "/assets/images/movies/babel-2006.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/9YoLdWeBSxAdR6BqQ5uS88d3FWO.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/o2eG4ugPId4cY6gp2C1MBm33UG.jpg"
     },
     {
       "slug": "bad-company-1972",
@@ -2617,11 +2727,11 @@
       "imdb_id": "tt0103759",
       "rating": 7.0,
       "poster": "/assets/images/movies/bad-lieutenant-1992.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/1wtEDA8osImgHAduxr8qBPmqrgn.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/m7NNNH0fAhkyIc4eEMUdyQy9NOB.jpg"
     },
     {
       "slug": "bad-lieutenant-port-of-call-new-orleans-2009",
-      "title": "Bad Lieutenant: Port of Call New Orleans",
+      "title": "The Bad Lieutenant - Port of Call: New Orleans",
       "sorttitle": "bad lieutenant port of call new orleans",
       "year": 2009,
       "decade": 2000,
@@ -2656,10 +2766,12 @@
         "Mori Masaki"
       ],
       "genres": [
+        "Adventure",
         "Animation",
         "Drama",
-        "War",
-        "History"
+        "History",
+        "Horror",
+        "War"
       ],
       "tmdb_id": "14087",
       "imdb_id": "tt0085218",
@@ -2688,7 +2800,7 @@
       "imdb_id": "tt0072684",
       "rating": 8.1,
       "poster": "/assets/images/movies/barry-lyndon-1975.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/ef6SvWbSfCFlKodJZqpIaTvsRRP.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/okdg55jhsr9k1F2lxsZoQncrLZL.jpg"
     },
     {
       "slug": "basic-instinct-1992",
@@ -2745,7 +2857,7 @@
       "decade": 1960,
       "runtime": 122,
       "size": 27429042589,
-      "plot": "Paratrooper commander Colonel Mathieu, a former French Resistance fighter during World War II, is sent to Algeria to reinforce efforts to squelch the uprisings of the Algerian War. There he faces Ali la Pointe, a former petty criminal who, as the leader of the Algerian Front de Liberation Nationale, directs terror strategies against the colonial French government occupation. As each side resorts to ever-increasing brutality, no violent act is too unthinkable.",
+      "plot": "Former petty criminal Ali la Pointe becomes a commander of the Algerian Front de Liberation Nationale, directing a guerilla insurgency against the colonial French occupation. Paratrooper commander Colonel Phillippe Mathieu, a veteran of World War II and the First Indochina War, is sent to Algeria to reinforce efforts to squelch the uprisings.",
       "tagline": "",
       "directors": [
         "Gillo Pontecorvo"
@@ -2767,7 +2879,7 @@
       "sorttitle": "battle royale",
       "year": 2000,
       "decade": 2000,
-      "runtime": 113,
+      "runtime": 114,
       "size": 74580423181,
       "plot": "In the future, the Japanese government captures a class of ninth-grade students and forces them to kill each other under the revolutionary \"Battle Royale\" act.",
       "tagline": "",
@@ -2896,7 +3008,8 @@
       "genres": [
         "History",
         "Drama",
-        "Adventure"
+        "Adventure",
+        "Action"
       ],
       "tmdb_id": "665",
       "imdb_id": "tt0052618",
@@ -2933,7 +3046,7 @@
       "year": 1986,
       "decade": 1980,
       "runtime": 95,
-      "size": 65907932316,
+      "size": 66678684324,
       "plot": "A reforming ex-gangster tries to reconcile with his estranged policeman brother, but the ties to his former gang are difficult to break.",
       "tagline": "",
       "directors": [
@@ -2997,7 +3110,7 @@
       "imdb_id": "tt0098691",
       "rating": 5.9,
       "poster": "/assets/images/movies/a-better-tomorrow-iii-love-and-death-in-saigon-1989.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/6lX8OmFpyIKpj7zo6MWfmNG3tvj.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/mYC9iqowIl2vCH1T7pu8IGmTdyw.jpg"
     },
     {
       "slug": "bicycle-thieves-1948",
@@ -3019,7 +3132,7 @@
       "imdb_id": "tt0040522",
       "rating": 8.2,
       "poster": "/assets/images/movies/bicycle-thieves-1948.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/nd6ItWuWGmTKhHXuxVC8kp86CmQ.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/kTUUiKGKrdRhJsCcYT3Ivtfuuzh.jpg"
     },
     {
       "slug": "birdman-or-the-unexpected-virtue-of-ignorance-2014",
@@ -3073,7 +3186,7 @@
       "sorttitle": "blade",
       "year": 1995,
       "decade": 1990,
-      "runtime": 106,
+      "runtime": 105,
       "size": 74641947019,
       "plot": "Adopted by a renowned swordsmith, a young man discovers that his biological father was killed by a powerful bandit called Lung. Leaving to seek revenge, he runs afoul of vicious desert scum, losing his right arm in the process. After being nursed back to health, he learns to compensate for his loss and returns to confront Lung.",
       "tagline": "",
@@ -3089,6 +3202,29 @@
       "rating": 6.9,
       "poster": "/assets/images/movies/the-blade-1995.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/mrmjRPR7Iy0g90rpRLtIUNqPDAo.jpg"
+    },
+    {
+      "slug": "blade-1998",
+      "title": "Blade",
+      "sorttitle": "blade",
+      "year": 1998,
+      "decade": 1990,
+      "runtime": 121,
+      "size": 53308154653,
+      "plot": "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
+      "tagline": "",
+      "directors": [
+        "Stephen Norrington"
+      ],
+      "genres": [
+        "Horror",
+        "Action"
+      ],
+      "tmdb_id": "36647",
+      "imdb_id": "tt0120611",
+      "rating": 7.1,
+      "poster": "/assets/images/movies/blade-1998.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/7NKfxJrQn053UJeLftlx4m4NTzo.jpg"
     },
     {
       "slug": "blade-of-the-immortal-2017",
@@ -3322,7 +3458,7 @@
       "imdb_id": "tt0082089",
       "rating": 7.4,
       "poster": "/assets/images/movies/body-heat-1981.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/g6seVGyULRgvHQfHZswlcbZlr1E.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/2LZCclEayw1Un46yAmmM0SXAYJt.jpg"
     },
     {
       "slug": "boogie-nights-1997",
@@ -3367,7 +3503,7 @@
       "imdb_id": "tt0443453",
       "rating": 7.4,
       "poster": "/assets/images/movies/borat-cultural-learnings-of-america-for-make-benefit-glorious-nation-of-kazakhstan-2006.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/lMxpaFElskdtbAnVEPSvG01SM4C.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/mEagEZkyUp18shDqX05w4zxTnEM.jpg"
     },
     {
       "slug": "bottle-rocket-1996",
@@ -3419,6 +3555,29 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/pMvTpyls1l3OEGKBvgRwKMT8a6O.jpg"
     },
     {
+      "slug": "the-boxer-s-omen-1983",
+      "title": "The Boxer's Omen",
+      "sorttitle": "boxers omen",
+      "year": 1983,
+      "decade": 1980,
+      "runtime": 105,
+      "size": 21887889408,
+      "plot": "After his brother was crippled in the ring by a cheating Thai boxer,  Chan Hung goes to Thailand to avenge him, and finds the key to an omen which may release their family from an ancient curse. He is then caught up in a spiraling web of fate, Buddhist curses, and black magic.",
+      "tagline": "",
+      "directors": [
+        "Kuei Chih-hung"
+      ],
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "tmdb_id": "49239",
+      "imdb_id": "tt0085951",
+      "rating": 7.0,
+      "poster": "/assets/images/movies/the-boxer-s-omen-1983.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/rHPyhAfz1hTmZfiLYN3bP01ou30.jpg"
+    },
+    {
       "slug": "boyz-n-the-hood-1991",
       "title": "Boyz n the Hood",
       "sorttitle": "boyz n the hood",
@@ -3437,9 +3596,32 @@
       ],
       "tmdb_id": "650",
       "imdb_id": "tt0101507",
-      "rating": 7.8,
+      "rating": 7.7,
       "poster": "/assets/images/movies/boyz-n-the-hood-1991.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/xensHK9qUso0rIrTeQw3ConGu2s.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/ojzo9tMl8ZLrQgdGApZJFLuS331.jpg"
+    },
+    {
+      "slug": "bram-stoker-s-dracula-1992",
+      "title": "Bram Stoker's Dracula",
+      "sorttitle": "bram stokers dracula",
+      "year": 1992,
+      "decade": 1990,
+      "runtime": 128,
+      "size": 65798979298,
+      "plot": "Count Dracula, a 15th-century prince, is condemned to live off the blood of the living for eternity. Young lawyer Jonathan Harker is sent to Dracula's castle to finalise a land deal, but when the Count sees a photo of Harker's fiancée, Mina, the spitting image of his dead wife, he imprisons him and sets off for London to track her down.",
+      "tagline": "",
+      "directors": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Romance",
+        "Horror"
+      ],
+      "tmdb_id": "6114",
+      "imdb_id": "tt0103874",
+      "rating": 7.4,
+      "poster": "/assets/images/movies/bram-stoker-s-dracula-1992.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/fGuhbAlDpvmNuC0vkz1vsIzYwsq.jpg"
     },
     {
       "slug": "branded-to-kill-1967",
@@ -3502,7 +3684,8 @@
         "Robert Altman"
       ],
       "genres": [
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
       "tmdb_id": "26525",
       "imdb_id": "tt0065492",
@@ -3556,7 +3739,7 @@
       "imdb_id": "tt0050212",
       "rating": 8.1,
       "poster": "/assets/images/movies/the-bridge-on-the-river-kwai-1957.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/dRHfCeAoJ6SsMffQ6lavNU9E55z.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/cGi9obHiooPoNR4JX72L9RooeOY.jpg"
     },
     {
       "slug": "brief-encounter-1945",
@@ -3626,6 +3809,29 @@
       "rating": 6.9,
       "poster": "/assets/images/movies/bringing-out-the-dead-1999.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/6UgzxKBBIdfTLrDQdDdFf1gpBBa.jpg"
+    },
+    {
+      "slug": "the-brood-1979",
+      "title": "The Brood",
+      "sorttitle": "brood",
+      "year": 1979,
+      "decade": 1970,
+      "runtime": 92,
+      "size": 60272749611,
+      "plot": "A man tries to uncover an unconventional psychologist's therapy techniques on his institutionalised wife, amidst a series of brutal murders.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "tmdb_id": "28942",
+      "imdb_id": "tt0078908",
+      "rating": 6.8,
+      "poster": "/assets/images/movies/the-brood-1979.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/mDr6XaqC9IKA2j35c24cGdc5a0W.jpg"
     },
     {
       "slug": "the-brutalist-2024",
@@ -3890,7 +4096,7 @@
       "decade": 1990,
       "runtime": 179,
       "size": 86752462579,
-      "plot": "In Las Vegas, two best friends--a casino executive and a Mafia enforcer--compete for a gambling empire and a fast-living, fast-loving socialite.",
+      "plot": "In Las Vegas, two best friends-a casino executive and a Mafia enforcer--compete for a gambling empire and a fast-living, fast-loving socialite.",
       "tagline": "",
       "directors": [
         "Martin Scorsese"
@@ -3929,7 +4135,7 @@
       "imdb_id": "tt0092067",
       "rating": 8.0,
       "poster": "/assets/images/movies/castle-in-the-sky-1986.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/j2ZvLJyz163MlmBFsoaDYOwxgws.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/3cyjYtLWCBE1uvWINHFsFnE8LUK.jpg"
     },
     {
       "slug": "lupin-the-third-the-castle-of-cagliostro-1979",
@@ -4004,7 +4210,7 @@
       "imdb_id": "tt0347618",
       "rating": 7.1,
       "poster": "/assets/images/movies/the-cat-returns-2002.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/hqeHcbtUWtv7CHInu5RNVNxpXCr.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/uIF0sIkLTc7BHB0WZ6Cl0dDwd5z.jpg"
     },
     {
       "slug": "cave-of-forgotten-dreams-2010",
@@ -4036,7 +4242,7 @@
       "decade": 2020,
       "runtime": 100,
       "size": 19167000259,
-      "plot": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
+      "plot": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
       "tagline": "",
       "directors": [
         "Tatsuya Yoshihara"
@@ -4051,7 +4257,7 @@
       "imdb_id": "tt30472557",
       "rating": 8.3,
       "poster": "/assets/images/movies/chainsaw-man-the-movie-reze-arc-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/pQBjQCtldmru3EhWVH83qKfnvPL.jpg"
     },
     {
       "slug": "chinatown-1974",
@@ -4084,11 +4290,11 @@
       "year": 1987,
       "decade": 1980,
       "runtime": 95,
-      "size": 72381272064,
+      "size": 65179325273,
       "plot": "A naïve young tax collector for the imperial government winds up spending the night in a haunted temple. There he falls in love with a beautiful woman who, unfortunately, is dead. With the aid of a powerful Daoist Swordsman, he must defeat undead hordes, overcome a sinister Tree Demoness, and descend to the pits of hell, to fight for the spirit he loves.",
       "tagline": "",
       "directors": [
-        "Tony Ching Siu-Tung"
+        "Tony Ching Siu-tung"
       ],
       "genres": [
         "Fantasy",
@@ -4098,7 +4304,7 @@
       "imdb_id": "tt0093978",
       "rating": 7.3,
       "poster": "/assets/images/movies/a-chinese-ghost-story-1987.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/A89LDBfE4I7peBt9flR29LjtBdf.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/qkxMRQvKUsvidg7ewU1pcEbSX4h.jpg"
     },
     {
       "slug": "a-chinese-odyssey-part-one-pandora-s-box-1995",
@@ -4111,7 +4317,7 @@
       "plot": "When the Goddess of Happiness tosses the Longevity Monk and his disciples out of heaven (because the Monkey King tried to attain immortality), the Monkey King is reincarnated as the Joker. He now spends his time chasing two jealous women. When one of them is dying, the Joker goes back in time in an attempt to save her.",
       "tagline": "",
       "directors": [
-        "Jeffrey Lau Chun-Wai"
+        "Jeffrey Lau Chun-wai"
       ],
       "genres": [
         "Action",
@@ -4171,7 +4377,7 @@
       "imdb_id": "tt0066921",
       "rating": 8.2,
       "poster": "/assets/images/movies/a-clockwork-orange-1971.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/nLFxvLokHe3bQmrmAfljIfax2jQ.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg"
     },
     {
       "slug": "cloud-2024",
@@ -4318,6 +4524,29 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/gvao0WZchzudp2oMF5sjgzwHY0q.jpg"
     },
     {
+      "slug": "comrades-almost-a-love-story-1996",
+      "title": "Comrades, Almost a Love Story",
+      "sorttitle": "comrades almost a love story",
+      "year": 1996,
+      "decade": 1990,
+      "runtime": 118,
+      "size": 21923870315,
+      "plot": "Jun arrives in Hong Kong from mainland China, hoping to be able to earn enough money to marry his girlfriend back home. He meets the streetwise Qiao and they become friends. As friendship turns into love, problems develop, and although they seem meant for each other they somehow keep missing out.",
+      "tagline": "",
+      "directors": [
+        "Peter Chan"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tmdb_id": "37185",
+      "imdb_id": "tt0117905",
+      "rating": 8.1,
+      "poster": "/assets/images/movies/comrades-almost-a-love-story-1996.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/zFPns25Qnt6WCM6DLQrPrNziC0e.jpg"
+    },
+    {
       "slug": "conclave-2024",
       "title": "Conclave",
       "sorttitle": "conclave",
@@ -4338,7 +4567,7 @@
       "imdb_id": "tt20215234",
       "rating": 7.4,
       "poster": "/assets/images/movies/conclave-2024.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/eZzNdjNDvaSoyywy9ICg2UmFwul.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/91SnazWmEWnnH988aaz0l6NaWY9.jpg"
     },
     {
       "slug": "the-conformist-1971",
@@ -4444,11 +4673,9 @@
         "Ang Lee"
       ],
       "genres": [
-        "Adventure",
-        "Drama",
-        "Action",
         "Romance",
-        "Fantasy"
+        "Drama",
+        "Action"
       ],
       "tmdb_id": "146",
       "imdb_id": "tt0190332",
@@ -4470,15 +4697,15 @@
         "Kiyoshi Kurosawa"
       ],
       "genres": [
-        "Crime",
         "Horror",
-        "Mystery"
+        "Mystery",
+        "Crime"
       ],
       "tmdb_id": "36095",
       "imdb_id": "tt0123948",
       "rating": 7.5,
       "poster": "/assets/images/movies/cure-1997.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/xxIRKSd9LmHojUD5grvMuGypwVC.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/yFNZidMRI7dTr7dklBfo3I2yMsc.jpg"
     },
     {
       "slug": "celine-and-julie-go-boating-1974",
@@ -4486,7 +4713,7 @@
       "sorttitle": "céline and julie go boating",
       "year": 1974,
       "decade": 1970,
-      "runtime": 193,
+      "runtime": 194,
       "size": 23956267395,
       "plot": "Julie, a daydreaming librarian, meets Céline, an enigmatic magician, and together they become the heroines of a time-warping adventure involving a haunted house, psychotropic candy, and a murder-mystery melodrama.",
       "tagline": "",
@@ -4502,7 +4729,7 @@
       "imdb_id": "tt0071381",
       "rating": 7.2,
       "poster": "/assets/images/movies/celine-and-julie-go-boating-1974.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/oSr9IXgkJtpI6yeUkoDU3gfffBe.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/b5GLJlkFFv4gIVPHAoBUQij1JL1.jpg"
     },
     {
       "slug": "daisies-1966",
@@ -4549,6 +4776,50 @@
       "rating": 7.9,
       "poster": "/assets/images/movies/dancer-in-the-dark-2000.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/vxvzf0cGtFY2Vpw5ULWumCIW6Ri.jpg"
+    },
+    {
+      "slug": "dangerous-game-1993",
+      "title": "Dangerous Game",
+      "sorttitle": "dangerous game",
+      "year": 1993,
+      "decade": 1990,
+      "runtime": 108,
+      "size": 22786086785,
+      "plot": "A New York film director, working on his latest movie in Los Angeles, begins to reflect the actions in his movie and real life, especially when he begins an affair with the lead actress.",
+      "tagline": "",
+      "directors": [
+        "Abel Ferrara"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "tmdb_id": "49299",
+      "imdb_id": "tt0106660",
+      "rating": 5.6,
+      "poster": "/assets/images/movies/dangerous-game-1993.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/vXqBQUTEpbuT035JgRS6R72NKyb.jpg"
+    },
+    {
+      "slug": "a-dangerous-method-2011",
+      "title": "A Dangerous Method",
+      "sorttitle": "dangerous method",
+      "year": 2011,
+      "decade": 2010,
+      "runtime": 99,
+      "size": 21414095123,
+      "plot": "Seduced by the challenge of an impossible case, the driven Dr. Carl Jung takes the unbalanced yet beautiful Sabina Spielrein as his patient. Jung’s weapon is the method of his master, the renowned Sigmund Freud. Both men fall under Sabina’s spell.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "tmdb_id": "48231",
+      "imdb_id": "tt1571222",
+      "rating": 6.4,
+      "poster": "/assets/images/movies/a-dangerous-method-2011.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/iGMz1vJEVZNdBafpE7vrHIj1Quo.jpg"
     },
     {
       "slug": "the-darjeeling-limited-2007",
@@ -4642,7 +4913,7 @@
       "imdb_id": "tt0069947",
       "rating": 7.8,
       "poster": "/assets/images/movies/the-day-of-the-jackal-1973.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/lvXPKpC2wRtp7mkOtohVmjglqpt.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/dbYaUQz3oeu4Pyedyy9fxB5AHyU.jpg"
     },
     {
       "slug": "days-of-being-wild-1990",
@@ -4655,7 +4926,7 @@
       "plot": "Yuddy, a Hong Kong playboy known for breaking girls' hearts, tries to find solace and truth after discovering the woman who raised him isn't his mother.",
       "tagline": "",
       "directors": [
-        "Wong Kar-Wai"
+        "Wong Kar-wai"
       ],
       "genres": [
         "Crime",
@@ -4666,7 +4937,7 @@
       "imdb_id": "tt0101258",
       "rating": 7.4,
       "poster": "/assets/images/movies/days-of-being-wild-1990.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/oBK7lTywbhvpY8AIdyS43yCVPbt.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/4TvipgMIlm0Pvk3mCICAodsKP6m.jpg"
     },
     {
       "slug": "dead-man-1995",
@@ -4716,6 +4987,30 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/n3QtJ6tqE0fnf4Qaxb0iujBk0lH.jpg"
     },
     {
+      "slug": "the-dead-zone-1983",
+      "title": "The Dead Zone",
+      "sorttitle": "dead zone",
+      "year": 1983,
+      "decade": 1980,
+      "runtime": 103,
+      "size": 70420126768,
+      "plot": "Johnny Smith is a schoolteacher with his whole life ahead of him but, after leaving his fiancee's home one night, is involved in a car crash which leaves him in a coma for 5 years. When he wakes, he discovers he has an ability to see into the past, present and future life of anyone with whom he comes into physical contact.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Thriller",
+        "Horror",
+        "Science Fiction"
+      ],
+      "tmdb_id": "11336",
+      "imdb_id": "tt0085407",
+      "rating": 7.1,
+      "poster": "/assets/images/movies/the-dead-zone-1983.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/icvgQHxrKEDx92VQ5WHiEmEAUKH.jpg"
+    },
+    {
       "slug": "decision-to-leave-2022",
       "title": "Decision to Leave",
       "sorttitle": "decision to leave",
@@ -4737,7 +5032,7 @@
       "imdb_id": "tt12477480",
       "rating": 7.2,
       "poster": "/assets/images/movies/decision-to-leave-2022.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/uUXgaOxPsr0jsBhGnkyIgw0g2ge.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/y7efrL5RlIRsGfrhcaiP35V1x2g.jpg"
     },
     {
       "slug": "the-deer-hunter-1978",
@@ -4817,7 +5112,7 @@
       "decade": 1970,
       "runtime": 112,
       "size": 6595281135,
-      "plot": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​",
+      "plot": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​​​​​​​",
       "tagline": "",
       "directors": [
         "Ken Russell"
@@ -4829,9 +5124,55 @@
       ],
       "tmdb_id": "31767",
       "imdb_id": "tt0066993",
-      "rating": 7.7,
+      "rating": 7.8,
       "poster": "/assets/images/movies/the-devils-1971.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg"
+    },
+    {
+      "slug": "django-1966",
+      "title": "Django",
+      "sorttitle": "django",
+      "year": 1966,
+      "decade": 1960,
+      "runtime": 92,
+      "size": 66335719716,
+      "plot": "A coffin-dragging gunslinger and a prostitute become embroiled in a bitter feud between a Klan of Southern racists and a band of Mexican Revolutionaries.",
+      "tagline": "",
+      "directors": [
+        "Sergio Corbucci"
+      ],
+      "genres": [
+        "Action",
+        "Western"
+      ],
+      "tmdb_id": "10772",
+      "imdb_id": "tt0060315",
+      "rating": 7.2,
+      "poster": "/assets/images/movies/django-1966.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/2tFsObjPy5Q0Ea4pb0ICPqVI2ht.jpg"
+    },
+    {
+      "slug": "django-unchained-2012",
+      "title": "Django Unchained",
+      "sorttitle": "django unchained",
+      "year": 2012,
+      "decade": 2010,
+      "runtime": 165,
+      "size": 37786966713,
+      "plot": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+      "tagline": "",
+      "directors": [
+        "Quentin Tarantino"
+      ],
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "tmdb_id": "68718",
+      "imdb_id": "tt1853728",
+      "rating": 8.5,
+      "poster": "/assets/images/movies/django-unchained-2012.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/2oZklIzUbvZXXzIFzv7Hi68d6xf.jpg"
     },
     {
       "slug": "do-the-right-thing-1989",
@@ -4948,7 +5289,7 @@
       "imdb_id": "tt0363163",
       "rating": 8.2,
       "poster": "/assets/images/movies/downfall-2004.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/cT80aGpjWZLn8rd7cLtsbktFMhf.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/xgAEfHByamMdRCA31oERQrsiutF.jpg"
     },
     {
       "slug": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb-1964",
@@ -4992,7 +5333,7 @@
       ],
       "tmdb_id": "104237",
       "imdb_id": "tt0060635",
-      "rating": 7.4,
+      "rating": 7.5,
       "poster": "/assets/images/movies/dragon-inn-1967.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/crnXlbyWywNnLLZXJ7vRjyTHspl.jpg"
     },
@@ -5150,7 +5491,7 @@
       "plot": "In 16th century, during the Ming dynasty era, every ten years the greatest swordsman from Japan faces the greatest swordsman from China in a duel to the death for their nation's honor. As a duel approaches, Chinese champion Bo Ching-Wan and Japanese champion Miyamoto uncover a plot to rig the fight.",
       "tagline": "",
       "directors": [
-        "Tony Ching Siu-Tung"
+        "Tony Ching Siu-tung"
       ],
       "genres": [
         "Action",
@@ -5185,7 +5526,7 @@
       "imdb_id": "tt1160419",
       "rating": 8.0,
       "poster": "/assets/images/movies/dune-2021.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/zRKQW58MBEY078AxkHxEJzUskCl.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg"
     },
     {
       "slug": "dune-part-two-2024",
@@ -5208,7 +5549,7 @@
       "imdb_id": "tt15239678",
       "rating": 8.4,
       "poster": "/assets/images/movies/dune-part-two-2024.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/l6b9YZEokZl1nt7q0pprrur6btG.jpg"
     },
     {
       "slug": "dunkirk-2017",
@@ -5226,13 +5567,37 @@
       "genres": [
         "War",
         "Action",
-        "Drama"
+        "History"
       ],
       "tmdb_id": "374720",
       "imdb_id": "tt5013056",
       "rating": 7.8,
       "poster": "/assets/images/movies/dunkirk-2017.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/ddIkmH3TpR6XSc47jj0BrGK5Rbz.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/pTwF9hLkqAtuOqXMdOyPwz4AgnI.jpg"
+    },
+    {
+      "slug": "eastern-condors-1987",
+      "title": "Eastern Condors",
+      "sorttitle": "eastern condors",
+      "year": 1987,
+      "decade": 1980,
+      "runtime": 97,
+      "size": 27038025990,
+      "plot": "A motley group of Chinese prisoners held in the US is sent on a covert mission with the promise of a pardon: to go deep into Vietnam and destroy a secret depot of missiles that the US left behind during the pull-out.",
+      "tagline": "",
+      "directors": [
+        "Sammo Hung Kam-bo"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "War"
+      ],
+      "tmdb_id": "68942",
+      "imdb_id": "tt0090956",
+      "rating": 7.1,
+      "poster": "/assets/images/movies/eastern-condors-1987.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/qwYf2MbQN2F13BxYNAPjYoUw1qV.jpg"
     },
     {
       "slug": "eastern-promises-2007",
@@ -5327,7 +5692,7 @@
       "imdb_id": "tt31176520",
       "rating": 6.6,
       "poster": "/assets/images/movies/eddington-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/5PJkK2iVXRO1ydrtgwuJdevmnOe.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/znr3SYHph3FtTLpcFTeuMAAJ5mP.jpg"
     },
     {
       "slug": "el-topo-1970",
@@ -5335,7 +5700,7 @@
       "sorttitle": "el topo",
       "year": 1970,
       "decade": 1970,
-      "runtime": 125,
+      "runtime": 124,
       "size": 19243806705,
       "plot": "El Topo decides to confront warrior Masters on a trans-formative desert journey he begins with his 6 year old son, who must bury his childhood totems to become a man.",
       "tagline": "",
@@ -5361,7 +5726,7 @@
       "decade": 1980,
       "runtime": 124,
       "size": 72102786412,
-      "plot": "A Victorian surgeon rescues a heavily disfigured man being mistreated by his \"owner\" as a side-show freak. Behind his monstrous façade, there is revealed a person of great intelligence and sensitivity. Based on the true story of Joseph Merrick (called John Merrick in the film), a severely deformed man in 19th century London.",
+      "plot": "A Victorian surgeon rescues a heavily disfigured man being mistreated by his \"owner\" as a side-show freak. Behind his monstrous façade, there is revealed a person of great intelligence and sensitivity.",
       "tagline": "",
       "directors": [
         "David Lynch"
@@ -5457,7 +5822,7 @@
       "plot": "After one thousand years, three vixens transform into humans. They seduce a poor young scholar who soon finds himself in a horrifying situation.",
       "tagline": "",
       "directors": [
-        "Lam Nai-Choi"
+        "Lam Ngai-chai"
       ],
       "genres": [
         "Fantasy",
@@ -5494,6 +5859,30 @@
       "rating": 7.7,
       "poster": "/assets/images/movies/everything-everywhere-all-at-once-2022.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg"
+    },
+    {
+      "slug": "existenz-1999",
+      "title": "eXistenZ",
+      "sorttitle": "existenz",
+      "year": 1999,
+      "decade": 1990,
+      "runtime": 97,
+      "size": 61087723525,
+      "plot": "A game designer on the run from assassins must play her latest virtual reality creation with a marketing trainee to determine if the game has been damaged.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "tmdb_id": "1946",
+      "imdb_id": "tt0120907",
+      "rating": 6.8,
+      "poster": "/assets/images/movies/existenz-1999.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/vgPBS3To8IuQ1sY1l9G97dqcsq2.jpg"
     },
     {
       "slug": "the-exorcist-1973",
@@ -5539,7 +5928,7 @@
       "imdb_id": "tt0120663",
       "rating": 7.5,
       "poster": "/assets/images/movies/eyes-wide-shut-1999.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg"
     },
     {
       "slug": "f-for-fake-1973",
@@ -5621,7 +6010,7 @@
       "plot": "An indifferent hitman, his infatuated business partner and an ex-convict search for love and meaning as their lives cross paths in Hong Kong.",
       "tagline": "",
       "directors": [
-        "Wong Kar-Wai"
+        "Wong Kar-wai"
       ],
       "genres": [
         "Action",
@@ -5795,7 +6184,32 @@
       "imdb_id": "tt0446059",
       "rating": 7.5,
       "poster": "/assets/images/movies/fearless-2006.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/sumVr8uduhPwx4H3cWjrP76i3AB.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/s94SoM4m1b6B4A4E42sEm64nXE.jpg"
+    },
+    {
+      "slug": "ferngully-the-last-rainforest-1992",
+      "title": "FernGully: The Last Rainforest",
+      "sorttitle": "ferngully the last rainforest",
+      "year": 1992,
+      "decade": 1990,
+      "runtime": 76,
+      "size": 23455221297,
+      "plot": "When a sprite named Crysta shrinks a human boy, Zak, down to her size, he vows to help the magical fairy folk stop a greedy logging company from destroying their home: the pristine rainforest known as FernGully. Zak and his new friends fight to defend FernGully from lumberjacks — and the vengeful spirit they accidentally unleash after chopping down a magic tree.",
+      "tagline": "",
+      "directors": [
+        "Bill Kroyer"
+      ],
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Animation",
+        "Adventure"
+      ],
+      "tmdb_id": "13225",
+      "imdb_id": "tt0104254",
+      "rating": 6.6,
+      "poster": "/assets/images/movies/ferngully-the-last-rainforest-1992.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/yEWh2uS2hYEMxfMKasrf0ysw874.jpg"
     },
     {
       "slug": "ferris-bueller-s-day-off-1986",
@@ -5839,7 +6253,7 @@
       "imdb_id": "tt0104257",
       "rating": 7.8,
       "poster": "/assets/images/movies/a-few-good-men-1992.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/H40nWdJngUc6gtytMAbElm9HOu.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/8UOdqhVP28OcnzNL6DnQf0GDLvR.jpg"
     },
     {
       "slug": "fight-club-1999",
@@ -5878,9 +6292,8 @@
         "Takehiko Inoue"
       ],
       "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Animation"
       ],
       "tmdb_id": "783675",
       "imdb_id": "tt15242330",
@@ -5908,7 +6321,7 @@
       "imdb_id": "tt0110200",
       "rating": 7.5,
       "poster": "/assets/images/movies/fist-of-legend-1994.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/pfseUmw5wH67YOgkPURnFmwUd6z.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/2XMjBxdICJWVmBMlbge2JySz7X9.jpg"
     },
     {
       "slug": "fitzcarraldo-1982",
@@ -5963,7 +6376,7 @@
       "year": 2017,
       "decade": 2010,
       "runtime": 112,
-      "size": 29127184493,
+      "size": 70129485236,
       "plot": "The story of a precocious six year-old and her ragtag group of friends whose summer break is filled with childhood wonder, possibility and a sense of adventure while the adults around them struggle with hard times.",
       "tagline": "",
       "directors": [
@@ -6032,7 +6445,7 @@
       "year": 2025,
       "decade": 2020,
       "runtime": 150,
-      "size": 22742408082,
+      "size": 89820091321,
       "plot": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
       "tagline": "",
       "directors": [
@@ -6104,7 +6517,7 @@
       "year": 2021,
       "decade": 2020,
       "runtime": 108,
-      "size": 26689496646,
+      "size": 79347383538,
       "plot": "The staff of an American magazine based in France puts out its last issue, with stories featuring an artist sentenced to life imprisonment, student riots, and a kidnapping resolved by a chef.",
       "tagline": "",
       "directors": [
@@ -6286,7 +6699,7 @@
       "imdb_id": "tt0347246",
       "rating": 7.4,
       "poster": "/assets/images/movies/ghost-in-the-shell-2-innocence-2004.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/8Cbzx17QdJ6xBx2uDkdlpWsemGg.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/8AGLGUYg9UqcDWXtAH0t7InsBd.jpg"
     },
     {
       "slug": "gladiator-2000",
@@ -6406,7 +6819,7 @@
       "imdb_id": "tt0099685",
       "rating": 8.7,
       "poster": "/assets/images/movies/goodfellas-1990.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/gILte6Zd7m1YneIr6MVhh30S9pr.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg"
     },
     {
       "slug": "the-grand-budapest-hotel-2014",
@@ -6415,7 +6828,7 @@
       "year": 2014,
       "decade": 2010,
       "runtime": 100,
-      "size": 29012113736,
+      "size": 75974901014,
       "plot": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
       "tagline": "",
       "directors": [
@@ -6452,7 +6865,7 @@
       "imdb_id": "tt0063032",
       "rating": 7.7,
       "poster": "/assets/images/movies/the-great-silence-1968.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/ksGuopH0XgXLNHJMvoqZMl3lHTT.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/85B6S6eV5uF0AyaEQ79BcyLirty.jpg"
     },
     {
       "slug": "the-green-knight-2021",
@@ -6523,7 +6936,7 @@
       "imdb_id": "tt0080623",
       "rating": 5.6,
       "poster": "/assets/images/movies/half-a-loaf-of-kung-fu-1978.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/9LhDEiMxCsuJe2zGsd3l0yuUJwd.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/dW6zDhGReASLfLR4UesVbBVwAE7.jpg"
     },
     {
       "slug": "hamnet-2025",
@@ -6546,7 +6959,7 @@
       "imdb_id": "tt14905854",
       "rating": 7.8,
       "poster": "/assets/images/movies/hamnet-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/73BClq9FOcrWrutnpiqhCNEWEwJ.jpg"
     },
     {
       "slug": "the-handmaiden-2016",
@@ -6594,7 +7007,7 @@
       "imdb_id": "tt0056058",
       "rating": 8.6,
       "poster": "/assets/images/movies/harakiri-1962.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/23XAzEpKuKUFLW2aWANbuNmqSvL.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg"
     },
     {
       "slug": "hard-boiled-1992",
@@ -6772,7 +7185,7 @@
       "imdb_id": "tt2582782",
       "rating": 7.6,
       "poster": "/assets/images/movies/hell-or-high-water-2016.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/kQVdpIPCqfpa24I8SQRiwOAbkLG.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/rmPx82V79OetmdWDkyw1gyED6OE.jpg"
     },
     {
       "slug": "her-2013",
@@ -6794,7 +7207,7 @@
       ],
       "tmdb_id": "152601",
       "imdb_id": "tt1798709",
-      "rating": 8.0,
+      "rating": 7.9,
       "poster": "/assets/images/movies/her-2013.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/1YnZchmaGc8dchgRPDpR1KGrixA.jpg"
     },
@@ -6847,7 +7260,32 @@
       "imdb_id": "tt0105619",
       "rating": 6.6,
       "poster": "/assets/images/movies/the-heroic-trio-1993.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/2eA6zc0rk4AiWuEFKRni4sW1OqO.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/2fyvvsokgUN35Til4hpXKIsDEdt.jpg"
+    },
+    {
+      "slug": "heroic-trio-2-executioners-1993",
+      "title": "Heroic Trio 2: Executioners",
+      "sorttitle": "heroic trio 2 executioners",
+      "year": 1993,
+      "decade": 1990,
+      "runtime": 97,
+      "size": 59103362327,
+      "plot": "In a post-nuclear world, three superpowered women fight an evil genius controlling the government and the water supply.",
+      "tagline": "",
+      "directors": [
+        "Johnnie To",
+        "Tony Ching"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "tmdb_id": "58311",
+      "imdb_id": "tt0108606",
+      "rating": 5.8,
+      "poster": "/assets/images/movies/heroic-trio-2-executioners-1993.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/vLbcIeTacmczPLCGrHygJiunrW3.jpg"
     },
     {
       "slug": "high-and-low-1963",
@@ -6906,7 +7344,7 @@
       "year": 2005,
       "decade": 2000,
       "runtime": 96,
-      "size": 17162081481,
+      "size": 73001274902,
       "plot": "An average family is thrust into the spotlight after the father commits a seemingly self-defense murder at his diner.",
       "tagline": "",
       "directors": [
@@ -6921,7 +7359,7 @@
       "imdb_id": "tt0399146",
       "rating": 7.4,
       "poster": "/assets/images/movies/a-history-of-violence-2005.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/iZHJsUYxhjI6kbooHoQRWXv6F8E.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/dwdZKVRjMqIGLDkdWAU0qs3VdU.jpg"
     },
     {
       "slug": "holy-flame-of-the-martial-world-1983",
@@ -6944,7 +7382,7 @@
       ],
       "tmdb_id": "74257",
       "imdb_id": "tt0086607",
-      "rating": 6.8,
+      "rating": 6.9,
       "poster": "/assets/images/movies/holy-flame-of-the-martial-world-1983.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/c9JLevnWfx9jcdHelAtcoBjaMW.jpg"
     },
@@ -6954,7 +7392,7 @@
       "sorttitle": "holy motors",
       "year": 2012,
       "decade": 2010,
-      "runtime": 116,
+      "runtime": 115,
       "size": 25576978438,
       "plot": "We follow 24 hours in the life of a being moving from life to life like a cold and solitary assassin moving from hit to hit. In each of these interwoven lives, the being possesses an entirely distinct identity: sometimes a man, sometimes a woman, sometimes youthful, sometimes old. By turns murderer, beggar, company chairman, monstrous creature, worker, family man.",
       "tagline": "",
@@ -6991,7 +7429,7 @@
       "imdb_id": "tt0071615",
       "rating": 7.7,
       "poster": "/assets/images/movies/the-holy-mountain-1973.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/oUceCsSe255ZKXCMsHhqXM1xuUp.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/35uGiE6AFbZBUCqcYGPANLuuoMn.jpg"
     },
     {
       "slug": "hoop-dreams-1994",
@@ -7107,7 +7545,7 @@
       "imdb_id": "tt0058604",
       "rating": 8.2,
       "poster": "/assets/images/movies/i-am-cuba-1964.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/cLKNGx0bFpbtsVOXeaXJw3dNcKQ.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/acLH19t48M0FviMd9XM2MA3NWGE.jpg"
     },
     {
       "slug": "i-saw-the-tv-glow-2024",
@@ -7117,7 +7555,7 @@
       "decade": 2020,
       "runtime": 100,
       "size": 18740924072,
-      "plot": "In late-90s suburbia, a lonely teenager meets a girl at school who introduces him to a mysterious late-night T.V. show — a vision of a supernatural world pulsing beneath their own. As time goes on, however, questions begin to arise about why the show sometimes seems more real than their own lives. In the pale glow of the television, their view of reality begins to crack.",
+      "plot": "In late-'90s suburbia, lonely teenager Owen meets Maddy, who introduces him to a mysterious late-night TV show. Questions begin to arise about why the show sometimes seems more real than their own lives, as their view of reality begins to crack.",
       "tagline": "",
       "directors": [
         "Jane Schoenbrun"
@@ -7214,7 +7652,7 @@
       "plot": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love.",
       "tagline": "",
       "directors": [
-        "Wong Kar-Wai"
+        "Wong Kar-wai"
       ],
       "genres": [
         "Drama",
@@ -7232,7 +7670,7 @@
       "sorttitle": "in the realm of the senses",
       "year": 1976,
       "decade": 1970,
-      "runtime": 102,
+      "runtime": 108,
       "size": 74048346293,
       "plot": "A passionate telling of the story of Sada Abe, a woman whose affair with her master led to an obsessive and ultimately destructive sexual relationship.",
       "tagline": "",
@@ -7289,7 +7727,7 @@
       "genres": [
         "Action",
         "Science Fiction",
-        "Adventure"
+        "Crime"
       ],
       "tmdb_id": "27205",
       "imdb_id": "tt1375666",
@@ -7354,15 +7792,13 @@
       "plot": "Chan Wing Yan, a young police officer, has been sent undercover as a mole in the local mafia. Lau Kin Ming, a young mafia member, infiltrates the police force. Years later, their older counterparts, Chen Wing Yan and Inspector Lau Kin Ming, respectively, race against time to expose the mole within their midst.",
       "tagline": "",
       "directors": [
-        "Andrew Lau Wai-Keung",
-        "Alan Mak Siu-Fai"
+        "Andrew Lau Wai-keung",
+        "Alan Mak Siu-fai"
       ],
       "genres": [
         "Drama",
-        "Action",
         "Thriller",
-        "Crime",
-        "Mystery"
+        "Crime"
       ],
       "tmdb_id": "10775",
       "imdb_id": "tt0338564",
@@ -7392,7 +7828,7 @@
       "imdb_id": "tt0361748",
       "rating": 8.4,
       "poster": "/assets/images/movies/inglourious-basterds-2009.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/hwNtEmmugU5Yd7hpfprNWI0DGIn.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg"
     },
     {
       "slug": "inherent-vice-2014",
@@ -7425,7 +7861,7 @@
       "year": 2013,
       "decade": 2010,
       "runtime": 105,
-      "size": 31069782503,
+      "size": 54611726363,
       "plot": "In Greenwich Village in the early 1960s, gifted but volatile folk musician Llewyn Davis struggles with money, relationships, and his uncertain future.",
       "tagline": "",
       "directors": [
@@ -7488,6 +7924,30 @@
       "rating": 6.5,
       "poster": "/assets/images/movies/internal-affairs-1990.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/a7RMVypNmxvEG0SzG9kXBJivfxX.jpg"
+    },
+    {
+      "slug": "interview-with-the-vampire-1994",
+      "title": "Interview with the Vampire",
+      "sorttitle": "interview with the vampire",
+      "year": 1994,
+      "decade": 1990,
+      "runtime": 123,
+      "size": 69966754586,
+      "plot": "A vampire relates his epic life story of love, betrayal, loneliness, and dark hunger to an over-curious reporter.",
+      "tagline": "",
+      "directors": [
+        "Neil Jordan"
+      ],
+      "genres": [
+        "Horror",
+        "Drama",
+        "Fantasy"
+      ],
+      "tmdb_id": "628",
+      "imdb_id": "tt0110148",
+      "rating": 7.5,
+      "poster": "/assets/images/movies/interview-with-the-vampire-1994.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/6cwkM6dkWU4F9YM0JCIqLDK2Aue.jpg"
     },
     {
       "slug": "invasion-of-the-body-snatchers-1978",
@@ -7581,7 +8041,7 @@
       "imdb_id": "tt34379307",
       "rating": 6.5,
       "poster": "/assets/images/movies/is-god-is-2026.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/kmS3arkEsybCEw0ddWhDVQxCXf5.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/6AS9zVu3rUs7dj4N2ZNnKjI8YZ1.jpg"
     },
     {
       "slug": "isle-of-dogs-2018",
@@ -7613,7 +8073,7 @@
       "sorttitle": "it was just an accident",
       "year": 2025,
       "decade": 2020,
-      "runtime": 104,
+      "runtime": 103,
       "size": 74506689839,
       "plot": "An unassuming mechanic is reminded of his time in an Iranian prison when he encounters a man he suspects to be his sadistic jailhouse captor.",
       "tagline": "",
@@ -7797,6 +8257,28 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/7I6VUdPj6tQECNHdviJkUHD2u89.jpg"
     },
     {
+      "slug": "johnny-guitar-1954",
+      "title": "Johnny Guitar",
+      "sorttitle": "johnny guitar",
+      "year": 1954,
+      "decade": 1950,
+      "runtime": 110,
+      "size": 15311306752,
+      "plot": "On the outskirts of town, the hard-nosed Vienna owns a saloon frequented by the undesirables of the region, including Dancin' Kid and his gang. Another patron of Vienna's establishment is Johnny Guitar, a former gunslinger and her lover. When a heist is pulled in town that results in a man's death, Emma Small, Vienna's rival, rallies the townsfolk to take revenge on Vienna's saloon – even without proof of her wrongdoing.",
+      "tagline": "",
+      "directors": [
+        "Nicholas Ray"
+      ],
+      "genres": [
+        "Western"
+      ],
+      "tmdb_id": "26596",
+      "imdb_id": "tt0047136",
+      "rating": 7.6,
+      "poster": "/assets/images/movies/johnny-guitar-1954.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/yiglnLtYEH6UGY1qFy4zacixCXf.jpg"
+    },
+    {
       "slug": "joint-security-area-2000",
       "title": "Joint Security Area",
       "sorttitle": "joint security area",
@@ -7804,7 +8286,7 @@
       "decade": 2000,
       "runtime": 108,
       "size": 63683088051,
-      "plot": "Two North Korean soldiers are killed in the border area between North and South Korea, prompting an investigation by a neutral body. The sergeant is the shooter, but the lead investigator, a Swiss-Korean woman, receives differing accounts from the two sides.",
+      "plot": "Two North Korean soldiers are killed in the border area between North and South Korea, prompting an investigation by a neutral body. The lead investigator receives differing accounts from the two sides.",
       "tagline": "",
       "directors": [
         "Park Chan-wook"
@@ -7841,7 +8323,7 @@
       "imdb_id": "tt0107290",
       "rating": 8.2,
       "poster": "/assets/images/movies/jurassic-park-1993.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/4SyDTF02R5BepqSdQmOaNCHObzF.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/f082quUW2kAtZXFZVGEfhwacZoG.jpg"
     },
     {
       "slug": "kagemusha-1980",
@@ -7851,7 +8333,7 @@
       "decade": 1980,
       "runtime": 180,
       "size": 75317830694,
-      "plot": "Akira Kurosawa's lauded feudal epic presents the tale of a petty thief who is recruited to impersonate Shingen, an aging warlord, in order to avoid attacks by competing clans. When Shingen dies, his generals reluctantly agree to have the impostor take over as the powerful ruler. He soon begins to appreciate life as Shingen, but his commitment to the role is tested when he must lead his troops into battle against the forces of a rival warlord.",
+      "plot": "A feudal epic presenting the tale of a petty thief who is recruited to impersonate Shingen, an aging warlord, in order to avoid attacks by competing clans. The impostor becomes comfortable living his life among nobility, but his responsibilities to his station grow more demanding the longer he occupies it.",
       "tagline": "",
       "directors": [
         "Akira Kurosawa"
@@ -7897,7 +8379,7 @@
       "year": 1989,
       "decade": 1980,
       "runtime": 103,
-      "size": 32830675094,
+      "size": 79613738342,
       "plot": "A young witch, on her mandatory year of independent life, finds fitting into a new community difficult while she supports herself by running an air courier service.",
       "tagline": "",
       "directors": [
@@ -7997,7 +8479,7 @@
       "plot": "2 million taels in gold has been stolen from a vault within the Forbidden City. The Empress wants the money returned within 10 days. Chief Constable Leng Tian-Ying is hired to bring back the gold robbers, dead or alive- and Leng's earned a reputation of never bringing anyone back alive.",
       "tagline": "",
       "directors": [
-        "Kuei Chih-Hung"
+        "Kuei Chih-hung"
       ],
       "genres": [
         "Action",
@@ -8054,7 +8536,7 @@
       "imdb_id": "tt0099939",
       "rating": 6.9,
       "poster": "/assets/images/movies/king-of-new-york-1990.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/oQMuvptruDYovmB9VFpnYDnVk5j.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/4SqkcTDow3cgXUsN2DC2RETbhAZ.jpg"
     },
     {
       "slug": "koyaanisqatsi-1983",
@@ -8080,6 +8562,32 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/84E96lyR81OvUjCimcrfuzn9er5.jpg"
     },
     {
+      "slug": "kpop-demon-hunters-2025",
+      "title": "KPop Demon Hunters",
+      "sorttitle": "kpop demon hunters",
+      "year": 2025,
+      "decade": 2020,
+      "runtime": 96,
+      "size": 58390871159,
+      "plot": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
+      "tagline": "",
+      "directors": [
+        "Maggie Kang",
+        "Chris Appelhans"
+      ],
+      "genres": [
+        "Fantasy",
+        "Music",
+        "Comedy",
+        "Animation"
+      ],
+      "tmdb_id": "803796",
+      "imdb_id": "tt14205554",
+      "rating": 7.4,
+      "poster": "/assets/images/movies/kpop-demon-hunters-2025.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg"
+    },
+    {
       "slug": "kung-fu-hustle-2004",
       "title": "Kung Fu Hustle",
       "sorttitle": "kung fu hustle",
@@ -8102,7 +8610,7 @@
       "imdb_id": "tt0373074",
       "rating": 7.7,
       "poster": "/assets/images/movies/kung-fu-hustle-2004.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/9XhZhoSnFJ3AjpfzdIiZVHLQIS4.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/4JKluvwcYvhkTNvWP5N3kcUNsPl.jpg"
     },
     {
       "slug": "kwaidan-1965",
@@ -8196,7 +8704,7 @@
       "imdb_id": "tt4925292",
       "rating": 7.4,
       "poster": "/assets/images/movies/lady-bird-2017.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/jwBiY1kE5089i2WpfS1MHDYp3VO.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/gDcu0DkF7atjWbJtfpw43yZrNoq.jpg"
     },
     {
       "slug": "lady-vengeance-2005",
@@ -8280,14 +8788,13 @@
         "John Woo"
       ],
       "genres": [
-        "Action",
-        "Drama"
+        "Action"
       ],
       "tmdb_id": "13514",
       "imdb_id": "tt0077655",
       "rating": 7.0,
       "poster": "/assets/images/movies/last-hurrah-for-chivalry-1979.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/4Hy25pG6hJhvNhdxCI3z3kiDJzj.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/2Qh8AHeYQlPD96O1aXU2yqKj4Il.jpg"
     },
     {
       "slug": "the-last-movie-1971",
@@ -8356,7 +8863,7 @@
       "imdb_id": "tt0067328",
       "rating": 8.0,
       "poster": "/assets/images/movies/the-last-picture-show-1971.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/fhzwleXGmiqBuQdWxmEwpkydhm4.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/fvmbYtOzQJqj0Y60UwyIB9iAaMD.jpg"
     },
     {
       "slug": "the-last-temptation-of-christ-1988",
@@ -8378,7 +8885,7 @@
       "imdb_id": "tt0095497",
       "rating": 7.5,
       "poster": "/assets/images/movies/the-last-temptation-of-christ-1988.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/rBqdcQeM1h05YjF9rFtPWnNaDO2.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/dbKwrFHB8wtRkqoIXuhBRhnucUZ.jpg"
     },
     {
       "slug": "the-last-waltz-1978",
@@ -8388,7 +8895,7 @@
       "decade": 1970,
       "runtime": 117,
       "size": 77739634454,
-      "plot": "Martin Scorsese's documentary intertwines footage from The Band's incredible farewell tour with probing backstage interviews and featured performances by Eric Clapton, Bob Dylan, Joni Mitchell, Van Morrison, and other rock legends.",
+      "plot": "Martin Scorsese's documentary intertwines footage from The Band's incredible farewell tour with probing backstage interviews and featured performances by Bob Dylan, Joni Mitchell, Van Morrison, Eric Clapton, and other rock legends.",
       "tagline": "",
       "directors": [
         "Martin Scorsese"
@@ -8494,7 +9001,7 @@
       "imdb_id": "tt1139797",
       "rating": 7.8,
       "poster": "/assets/images/movies/let-the-right-one-in-2008.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/tu9RF8tzmT3umpWUBWYXQhxN77R.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/mSl9sxOFwBtl2f1FMprrlLqJqON.jpg"
     },
     {
       "slug": "letters-from-iwo-jima-2006",
@@ -8659,7 +9166,7 @@
       "imdb_id": "tt3464902",
       "rating": 7.1,
       "poster": "/assets/images/movies/the-lobster-2015.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/iH2esZUZvt8qlJgu74WBvibDnfF.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/s48CvFbWoWHhSPgz2wW9Rffw04q.jpg"
     },
     {
       "slug": "lock-stock-and-two-smoking-barrels-1998",
@@ -8682,7 +9189,7 @@
       "imdb_id": "tt0120735",
       "rating": 8.1,
       "poster": "/assets/images/movies/lock-stock-and-two-smoking-barrels-1998.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/cXQH2u7wUIX1eoIdEj51kHXoWhX.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg"
     },
     {
       "slug": "the-long-goodbye-1973",
@@ -8699,8 +9206,8 @@
       ],
       "genres": [
         "Mystery",
-        "Drama",
-        "Crime"
+        "Crime",
+        "Comedy"
       ],
       "tmdb_id": "1847",
       "imdb_id": "tt0070334",
@@ -8811,7 +9318,7 @@
       "decade": 2010,
       "runtime": 93,
       "size": 19682505189,
-      "plot": "The iconic \"gentleman thief\" Lupin III returns in an action-packed, continent-spanning adventure, as Lupin III and his colorful underworld companions race to uncover the secrets of the mysterious Bresson Diary, before it falls into the hands of a dark cabal that will stop at nothing to resurrect the Third Reich.",
+      "plot": "The iconic \"gentleman thief\" Lupin III returns in an action-packed, continent-spanning adventure, as Lupin III and his colourful underworld companions race to uncover the secrets of the mysterious Bresson Diary, before it falls into the hands of a dark cabal that will stop at nothing to resurrect the Third Reich.",
       "tagline": "",
       "directors": [
         "Takashi Yamazaki"
@@ -8827,7 +9334,7 @@
       "imdb_id": "tt10621032",
       "rating": 6.9,
       "poster": "/assets/images/movies/lupin-iii-the-first-2019.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/3AQf7ne7L6FsXbphdNDIczC8Bfd.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/sk5KCRdQ0GVP6fngh03PVkRMBb6.jpg"
     },
     {
       "slug": "lupin-the-iiird-goemon-s-blood-spray-2017",
@@ -8852,7 +9359,7 @@
       "imdb_id": "tt6047974",
       "rating": 7.3,
       "poster": "/assets/images/movies/lupin-the-iiird-goemon-s-blood-spray-2017.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/viu7bXs0coL7c1B7J0izS6Xs5wT.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/pHIF6Uc79qcquP5LEz22yPUpSOc.jpg"
     },
     {
       "slug": "lupin-the-3rd-the-elusiveness-of-the-fog-2007",
@@ -8929,7 +9436,7 @@
       ],
       "tmdb_id": "39954",
       "imdb_id": "tt0834586",
-      "rating": 6.7,
+      "rating": 6.6,
       "poster": "/assets/images/movies/lupin-the-third-angel-tactics-2005.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/yIoYt4hLPQ4zEcCv5MduOwilU0s.jpg"
     },
@@ -9065,7 +9572,7 @@
       "imdb_id": "tt0170181",
       "rating": 6.9,
       "poster": "/assets/images/movies/lupin-the-third-farewell-to-nostradamus-1995.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/xo2ryu4VQC1e4KGpvHnxm1Y71kZ.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/2ANO37dJcxeH7hUls8nekGWWwqF.jpg"
     },
     {
       "slug": "lupin-the-third-from-siberia-with-love-1992",
@@ -9244,7 +9751,7 @@
       ],
       "tmdb_id": "491667",
       "imdb_id": "tt2551708",
-      "rating": 6.8,
+      "rating": 6.9,
       "poster": "/assets/images/movies/lupin-the-third-lupin-family-lineup-2012.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/nqfAxYyLkn69ur6d8lwzSev7Sau.jpg"
     },
@@ -9270,7 +9777,7 @@
       ],
       "tmdb_id": "31053",
       "imdb_id": "tt0461570",
-      "rating": 7.0,
+      "rating": 6.9,
       "poster": "/assets/images/movies/lupin-the-third-missed-by-a-dollar-2000.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/pWnGh4KNo2tY179MIC9jWTe4LWJ.jpg"
     },
@@ -9296,7 +9803,7 @@
       ],
       "tmdb_id": "80865",
       "imdb_id": "tt0834583",
-      "rating": 6.3,
+      "rating": 6.2,
       "poster": "/assets/images/movies/lupin-the-third-napoleon-s-dictionary-1991.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/AqaxgvUoVtHcpbFaB7JA8CTD8BU.jpg"
     },
@@ -9454,7 +9961,7 @@
       ],
       "tmdb_id": "31594",
       "imdb_id": "tt0461571",
-      "rating": 6.5,
+      "rating": 6.4,
       "poster": "/assets/images/movies/lupin-the-third-the-columbus-files-1999.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/qrUaucJ1wJcI7AAnuHtoi2OVbml.jpg"
     },
@@ -9506,7 +10013,7 @@
       ],
       "tmdb_id": "80861",
       "imdb_id": "tt0834582",
-      "rating": 6.8,
+      "rating": 6.7,
       "poster": "/assets/images/movies/lupin-the-third-the-hemingway-papers-1990.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/AiAkvd6RuRVs0yd0712ZmXwr1U0.jpg"
     },
@@ -9788,7 +10295,7 @@
       "imdb_id": "tt1392190",
       "rating": 8.1,
       "poster": "/assets/images/movies/mad-max-fury-road-2015.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/gqrnQA6Xppdl8vIb2eJc58VC1tW.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg"
     },
     {
       "slug": "madagascar-2005",
@@ -9822,7 +10329,7 @@
       "sorttitle": "magellan",
       "year": 2025,
       "decade": 2020,
-      "runtime": 164,
+      "runtime": 160,
       "size": 41963398852,
       "plot": "At the dawn of the modern era, Portuguese explorer Ferdinand Magellan leads an expedition under the Spanish crown in search of the first westward route to the Spice Islands. He embarks on a perilous journey across the uncharted Pacific, where his fleet faces starvation, mutiny, and the psychological toll of endless seas. Upon reaching the shores of Cebu, Magellan is pulled into a fatal conflict with the natives by his drive to spread Catholicism, culminating in his tragic doom.",
       "tagline": "",
@@ -9951,7 +10458,7 @@
       ],
       "tmdb_id": "991",
       "imdb_id": "tt0074851",
-      "rating": 6.6,
+      "rating": 6.5,
       "poster": "/assets/images/movies/the-man-who-fell-to-earth-1976.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/ew3x9p8A28p3sLE8OaHwUsb1mSQ.jpg"
     },
@@ -10048,7 +10555,7 @@
       "imdb_id": "tt32916440",
       "rating": 7.5,
       "poster": "/assets/images/movies/marty-supreme-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/6h7w8R4BA7vubEmEEW5vYEjuoz6.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg"
     },
     {
       "slug": "mary-and-max-2009",
@@ -10215,6 +10722,30 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg"
     },
     {
+      "slug": "miami-vice-2006",
+      "title": "Miami Vice",
+      "sorttitle": "miami vice",
+      "year": 2006,
+      "decade": 2000,
+      "runtime": 132,
+      "size": 40726822143,
+      "plot": "A case involving drug lords and murder in South Florida takes a personal turn for undercover detectives Sonny Crockett and Ricardo Tubbs. Unorthodox Crockett gets involved romantically with the Chinese-Cuban wife of a trafficker of arms and drugs, while Tubbs deals with an assault on those he loves.",
+      "tagline": "",
+      "directors": [
+        "Michael Mann"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "tmdb_id": "82",
+      "imdb_id": "tt0430357",
+      "rating": 6.1,
+      "poster": "/assets/images/movies/miami-vice-2006.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/jYhMlpOJMIiDTGcwZsKikZ7FShq.jpg"
+    },
+    {
       "slug": "michael-clayton-2007",
       "title": "Michael Clayton",
       "sorttitle": "michael clayton",
@@ -10378,6 +10909,30 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/PnwQJeWhmx9wh9wWM0a0YhLmE.jpg"
     },
     {
+      "slug": "mission-impossible-1996",
+      "title": "Mission: Impossible",
+      "sorttitle": "mission impossible",
+      "year": 1996,
+      "decade": 1990,
+      "runtime": 111,
+      "size": 55955516318,
+      "plot": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
+      "tagline": "",
+      "directors": [
+        "Brian De Palma"
+      ],
+      "genres": [
+        "Adventure",
+        "Action",
+        "Thriller"
+      ],
+      "tmdb_id": "954",
+      "imdb_id": "tt0117060",
+      "rating": 7.2,
+      "poster": "/assets/images/movies/mission-impossible-1996.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/sra8XnL96OyLHENcglmZJg6HA8z.jpg"
+    },
+    {
       "slug": "moneyball-2011",
       "title": "Moneyball",
       "sorttitle": "moneyball",
@@ -10424,6 +10979,30 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/dZJcOyRonN0Kb7kJR3DE3esGn16.jpg"
     },
     {
+      "slug": "ms-45-1981",
+      "title": "Ms .45",
+      "sorttitle": "ms 45",
+      "year": 1981,
+      "decade": 1980,
+      "runtime": 81,
+      "size": 56600093425,
+      "plot": "After being attacked and raped twice in one day, a timid, mute seamstress becomes a violent agent of revenge for wronged women.",
+      "tagline": "",
+      "directors": [
+        "Abel Ferrara"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Action"
+      ],
+      "tmdb_id": "22171",
+      "imdb_id": "tt0082776",
+      "rating": 6.8,
+      "poster": "/assets/images/movies/ms-45-1981.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/vXrZ7pyHHQGBSyfXC791b62Ouxv.jpg"
+    },
+    {
       "slug": "mulholland-drive-2001",
       "title": "Mulholland Drive",
       "sorttitle": "mulholland drive",
@@ -10445,7 +11024,7 @@
       "imdb_id": "tt0166924",
       "rating": 7.9,
       "poster": "/assets/images/movies/mulholland-drive-2001.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/g9ClaS5EqU0Hk8WIbMNhld0Bk6f.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/kxgrGGbifN60x5BopH4wk7T4Twe.jpg"
     },
     {
       "slug": "my-dinner-with-andre-1981",
@@ -10514,7 +11093,7 @@
       "imdb_id": "tt0370986",
       "rating": 7.6,
       "poster": "/assets/images/movies/mysterious-skin-2005.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/yiNHoIFUlFAByjXkTDdJOK9nw2Z.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/fg7n4tQTPnUV5JLjlkI0daeLbbn.jpg"
     },
     {
       "slug": "naked-1993",
@@ -10540,13 +11119,36 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/uIh3mW3AuSM7ww7NYtvSWDQ1zc7.jpg"
     },
     {
+      "slug": "naked-lunch-1991",
+      "title": "Naked Lunch",
+      "sorttitle": "naked lunch",
+      "year": 1991,
+      "decade": 1990,
+      "runtime": 115,
+      "size": 80244240743,
+      "plot": "Blank-faced bug killer Bill Lee and his dead-eyed wife, Joan, like to get high on Bill's pest poisons while lounging with Beat poet pals. After meeting the devilish Dr. Benway, Bill gets a drug made from a centipede. Upon indulging, he accidentally kills Joan, takes orders from his typewriter-turned-cockroach, ends up in a constantly mutating Mediterranean city and learns that his hip friends have published his work -- which he doesn't remember writing.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "tmdb_id": "2742",
+      "imdb_id": "tt0102511",
+      "rating": 6.9,
+      "poster": "/assets/images/movies/naked-lunch-1991.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/mBteXONDhdVyXRNxj54eMNGNqyT.jpg"
+    },
+    {
       "slug": "nashville-1975",
       "title": "Nashville",
       "sorttitle": "nashville",
       "year": 1975,
       "decade": 1970,
       "runtime": 160,
-      "size": 32261062767,
+      "size": 90926310089,
       "plot": "The intersecting stories of twenty-four characters—from country star to wannabe to reporter to waitress—and their connection through the music business in Nashville, Tennessee.",
       "tagline": "",
       "directors": [
@@ -10623,7 +11225,7 @@
       "plot": "During the Ming Dynasty, power-crazed eunuch Tso Siu Yan rules his desert region of China as if he were Emperor, ruthlessly thwarts plots against him and sets a trap for one of his enemies at the Dragon Gate Inn.",
       "tagline": "",
       "directors": [
-        "Raymond Lee Wai-Man"
+        "Raymond Lee Wai-man"
       ],
       "genres": [
         "Action",
@@ -10666,7 +11268,7 @@
       "year": 2006,
       "decade": 2000,
       "runtime": 108,
-      "size": 15648431023,
+      "size": 19659997081,
       "plot": "Chaos reigns at the natural history museum when night watchman Larry Daley accidentally stirs up an ancient curse, awakening Attila the Hun, an army of gladiators, a Tyrannosaurus rex and other exhibits.",
       "tagline": "",
       "directors": [
@@ -10786,7 +11388,7 @@
       "year": 2026,
       "decade": 2020,
       "runtime": 100,
-      "size": 26635403507,
+      "size": 60845995395,
       "plot": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008.",
       "tagline": "",
       "directors": [
@@ -10799,7 +11401,7 @@
       ],
       "tmdb_id": "1154538",
       "imdb_id": "tt35522483",
-      "rating": 7.7,
+      "rating": 7.6,
       "poster": "/assets/images/movies/nirvanna-the-band-the-show-the-movie-2026.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/hs4QXgPuKJ4PPwYBWNTod61RKiA.jpg"
     },
@@ -10826,7 +11428,7 @@
       "imdb_id": "tt0477348",
       "rating": 8.2,
       "poster": "/assets/images/movies/no-country-for-old-men-2007.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/gddUsvfyySrM5k8B8wwJy2VRlBx.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg"
     },
     {
       "slug": "no-other-choice-2025",
@@ -10876,6 +11478,29 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg"
     },
     {
+      "slug": "nosferatu-1922",
+      "title": "Nosferatu",
+      "sorttitle": "nosferatu",
+      "year": 1922,
+      "decade": 1920,
+      "runtime": 94,
+      "size": 27946519057,
+      "plot": "The mysterious Count Orlok summons a happily married real estate agent to his castle, located up in the Transylvanian mountains, to finalise a terrifying deal.",
+      "tagline": "",
+      "directors": [
+        "F. W. Murnau"
+      ],
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "tmdb_id": "653",
+      "imdb_id": "tt0013442",
+      "rating": 7.8,
+      "poster": "/assets/images/movies/nosferatu-1922.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/cA9iGtvjRGJHzDBfrq48l0eyCvA.jpg"
+    },
+    {
       "slug": "nosferatu-2024",
       "title": "Nosferatu",
       "sorttitle": "nosferatu",
@@ -10896,7 +11521,7 @@
       "imdb_id": "tt5040012",
       "rating": 7.1,
       "poster": "/assets/images/movies/nosferatu-2024.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/gprjiZWY43vxSKngMha1wfb5TGG.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg"
     },
     {
       "slug": "nosferatu-the-vampyre-1979",
@@ -10989,7 +11614,31 @@
       "imdb_id": "tt37287335",
       "rating": 7.8,
       "poster": "/assets/images/movies/obsession-2026.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/rZfmzpixLKLR3Hg2u0WgC7XLFl8.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg"
+    },
+    {
+      "slug": "the-odyssey-2026",
+      "title": "The Odyssey",
+      "sorttitle": "odyssey",
+      "year": 2026,
+      "decade": 2020,
+      "runtime": 173,
+      "size": 88324458149,
+      "plot": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "",
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "tmdb_id": "1368337",
+      "imdb_id": "tt33764258",
+      "rating": 8.3,
+      "poster": "/assets/images/movies/the-odyssey-2026.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg"
     },
     {
       "slug": "office-space-1999",
@@ -11028,7 +11677,6 @@
       ],
       "genres": [
         "Western",
-        "Action",
         "Drama"
       ],
       "tmdb_id": "785663",
@@ -11036,6 +11684,29 @@
       "rating": 7.3,
       "poster": "/assets/images/movies/old-henry-2021.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/1uCX0fpYOdvrTIYulFymWOP08HT.jpg"
+    },
+    {
+      "slug": "the-omen-1976",
+      "title": "The Omen",
+      "sorttitle": "omen",
+      "year": 1976,
+      "decade": 1970,
+      "runtime": 111,
+      "size": 25535514000,
+      "plot": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil.",
+      "tagline": "",
+      "directors": [
+        "Richard Donner"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "tmdb_id": "794",
+      "imdb_id": "tt0075005",
+      "rating": 7.5,
+      "poster": "/assets/images/movies/the-omen-1976.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/5sfbPsenSrbH8pzVMjEd0LUu50Y.jpg"
     },
     {
       "slug": "once-upon-a-time-in-america-1984",
@@ -11066,7 +11737,7 @@
       "sorttitle": "once upon a time in china",
       "year": 1991,
       "decade": 1990,
-      "runtime": 134,
+      "runtime": 133,
       "size": 29046231177,
       "plot": "In late 19th-century Canton, legendary hero Wong Fei-Hung battles foreign forces' (English, French and American) plundering of China. When Aunt Yee returns from America totally westernised, Wong assumes the role of protector. This proves difficult when his martial arts school and local militia become involved in fierce battles with foreign and local governments. As violence escalates, even Aunt Yee has to question her new western ideals, but is it possible to fight guns with Kung Fu?",
       "tagline": "",
@@ -11104,11 +11775,11 @@
       "imdb_id": "tt0105839",
       "rating": 7.3,
       "poster": "/assets/images/movies/once-upon-a-time-in-china-ii-1992.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/zrSmI2wP2WIkWrgfP7IDSY1F9fW.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/tUeiqEqeyFzlutOzw3h3Sq9Ok3i.jpg"
     },
     {
       "slug": "once-upon-a-time-in-hollywood-2019",
-      "title": "Once Upon a Time... in Hollywood",
+      "title": "Once Upon a Time in... Hollywood",
       "sorttitle": "once upon a time in hollywood",
       "year": 2019,
       "decade": 2010,
@@ -11128,7 +11799,7 @@
       "imdb_id": "tt7131622",
       "rating": 7.6,
       "poster": "/assets/images/movies/once-upon-a-time-in-hollywood-2019.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/xwgBHC2FgoIrQitl8jZwXXdsR9u.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg"
     },
     {
       "slug": "once-upon-a-time-in-the-west-1968",
@@ -11175,7 +11846,7 @@
       "imdb_id": "tt30144839",
       "rating": 7.6,
       "poster": "/assets/images/movies/one-battle-after-another-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/zpEWFNqoN8Qg1SzMMHmaGyOBTdW.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg"
     },
     {
       "slug": "one-cut-of-the-dead-2017",
@@ -11224,6 +11895,29 @@
       "rating": 6.6,
       "poster": "/assets/images/movies/only-the-river-flows-2023.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/jZjzMYXD8H9gnS1GMORTPynrHXI.jpg"
+    },
+    {
+      "slug": "the-outsiders-1983",
+      "title": "The Outsiders",
+      "sorttitle": "outsiders",
+      "year": 1983,
+      "decade": 1980,
+      "runtime": 91,
+      "size": 82078380506,
+      "plot": "In 1960s Tulsa, class divisions ignite a violent rivalry between the working-class Greasers and the privileged Socs. When a deadly encounter forces two Greasers, Ponyboy and Johnny, to flee, their struggle for survival and redemption exposes the fragile innocence and enduring bonds of youth on the wrong side of town.",
+      "tagline": "",
+      "directors": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "tmdb_id": "227",
+      "imdb_id": "tt0086066",
+      "rating": 7.0,
+      "poster": "/assets/images/movies/the-outsiders-1983.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/hpzbQDjl2yzf6MwrYOrbDJCmojc.jpg"
     },
     {
       "slug": "paper-moon-1973",
@@ -11294,7 +11988,7 @@
       "imdb_id": "tt0019254",
       "rating": 8.1,
       "poster": "/assets/images/movies/the-passion-of-joan-of-arc-1928.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/5YyWhr5cgVeYYHbsWjyQ0OGKkmu.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/uyYwhxRnXGuGWoCxiAdINlRExud.jpg"
     },
     {
       "slug": "pat-garrett-billy-the-kid-1973",
@@ -11400,8 +12094,8 @@
       "sorttitle": "perfect blue",
       "year": 1998,
       "decade": 1990,
-      "runtime": 81,
-      "size": 20556022330,
+      "runtime": 82,
+      "size": 51322182626,
       "plot": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia.",
       "tagline": "",
       "directors": [
@@ -11437,7 +12131,7 @@
       "imdb_id": "tt27503384",
       "rating": 7.9,
       "poster": "/assets/images/movies/perfect-days-2023.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/hjWxngV6tidwDkfJDEgMjHD2KEz.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/7WBIaphEm09Z8WFBo85kWGxYYkk.jpg"
     },
     {
       "slug": "persona-1966",
@@ -11460,6 +12154,30 @@
       "rating": 8.0,
       "poster": "/assets/images/movies/persona-1966.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/amr72SENYz7AM4Hq5WBXxFBJEY6.jpg"
+    },
+    {
+      "slug": "phantom-of-the-paradise-1974",
+      "title": "Phantom of the Paradise",
+      "sorttitle": "phantom of the paradise",
+      "year": 1974,
+      "decade": 1970,
+      "runtime": 92,
+      "size": 22855220983,
+      "plot": "Singer-songwriter Winslow Leach seeks revenge on the nefarious music producer Swan, who steals both Winslow's music and his favorite singer for the grand opening of Swan's new rock palace, the Paradise.",
+      "tagline": "",
+      "directors": [
+        "Brian De Palma"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Music"
+      ],
+      "tmdb_id": "27327",
+      "imdb_id": "tt0071994",
+      "rating": 7.3,
+      "poster": "/assets/images/movies/phantom-of-the-paradise-1974.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/mO5rgg8mr4fUIMrZykwP2MjPVmZ.jpg"
     },
     {
       "slug": "phantom-thread-2017",
@@ -11500,7 +12218,7 @@
       "genres": [
         "Comedy",
         "Adventure",
-        "Crime"
+        "Thriller"
       ],
       "tmdb_id": "1137350",
       "imdb_id": "tt30840798",
@@ -11593,9 +12311,7 @@
       "genres": [
         "Mystery",
         "Drama",
-        "Thriller",
-        "Comedy",
-        "Crime"
+        "Thriller"
       ],
       "tmdb_id": "10403",
       "imdb_id": "tt0105151",
@@ -11648,6 +12364,30 @@
       "rating": 7.2,
       "poster": "/assets/images/movies/point-blank-1967.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/sousyLLi3l14qho6gATKYX7pEyR.jpg"
+    },
+    {
+      "slug": "ponyo-2008",
+      "title": "Ponyo",
+      "sorttitle": "ponyo",
+      "year": 2008,
+      "decade": 2000,
+      "runtime": 100,
+      "size": 22783856610,
+      "plot": "When Sosuke, a young boy who lives on a clifftop overlooking the sea, rescues a stranded goldfish named Ponyo, he discovers more than he bargained for. Ponyo is a curious, energetic young creature who yearns to be human, but even as she causes chaos around the house, her father, a powerful sorcerer, schemes to return Ponyo to the sea.",
+      "tagline": "",
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "tmdb_id": "12429",
+      "imdb_id": "tt0876563",
+      "rating": 7.6,
+      "poster": "/assets/images/movies/ponyo-2008.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/1QmEcK0w2Ub4Hm094fHbZT8vA7o.jpg"
     },
     {
       "slug": "poor-things-2023",
@@ -11704,7 +12444,7 @@
       "year": 2019,
       "decade": 2010,
       "runtime": 121,
-      "size": 33227321568,
+      "size": 83515075206,
       "plot": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
       "tagline": "",
       "directors": [
@@ -11773,8 +12513,8 @@
       "sorttitle": "prestige",
       "year": 2006,
       "decade": 2000,
-      "runtime": 130,
-      "size": 58226807328,
+      "runtime": 131,
+      "size": 58232930518,
       "plot": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
       "tagline": "",
       "directors": [
@@ -11828,16 +12568,16 @@
         "Rob Reiner"
       ],
       "genres": [
-        "Adventure",
         "Fantasy",
+        "Comedy",
         "Romance",
-        "Family"
+        "Adventure"
       ],
       "tmdb_id": "2493",
       "imdb_id": "tt0093779",
       "rating": 8.0,
       "poster": "/assets/images/movies/the-princess-bride-1987.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/2CisgvF2HcIVnbMZbSjASCtSgEb.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg"
     },
     {
       "slug": "princess-mononoke-1997",
@@ -12055,6 +12795,28 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg"
     },
     {
+      "slug": "rabid-1977",
+      "title": "Rabid",
+      "sorttitle": "rabid",
+      "year": 1977,
+      "decade": 1970,
+      "runtime": 91,
+      "size": 64101998269,
+      "plot": "A young woman develops a taste for human blood after experimental plastic surgery, and her victims turn into bloodthirsty zombies, leading into a city-wide epidemic.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "tmdb_id": "29437",
+      "imdb_id": "tt0076590",
+      "rating": 6.3,
+      "poster": "/assets/images/movies/rabid-1977.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/7ICl9c70ntA61ayFhlfmwtLzSqt.jpg"
+    },
+    {
       "slug": "raging-bull-1980",
       "title": "Raging Bull",
       "sorttitle": "raging bull",
@@ -12131,7 +12893,7 @@
       "year": 1991,
       "decade": 1990,
       "runtime": 125,
-      "size": 27043621694,
+      "size": 69932075529,
       "plot": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained.",
       "tagline": "",
       "directors": [
@@ -12192,7 +12954,7 @@
       "imdb_id": "tt0047396",
       "rating": 8.4,
       "poster": "/assets/images/movies/rear-window-1954.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/zGs5tZOlvc9cprdcU6kDOVNpujf.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/5bN06p5OwRUEqcfrtNs5egV16yb.jpg"
     },
     {
       "slug": "red-cliff-2008",
@@ -12208,11 +12970,9 @@
         "John Woo"
       ],
       "genres": [
-        "Adventure",
-        "Drama",
         "History",
-        "Action",
-        "War"
+        "War",
+        "Action"
       ],
       "tmdb_id": "12289",
       "imdb_id": "tt0425637",
@@ -12234,8 +12994,8 @@
         "Sean Baker"
       ],
       "genres": [
-        "Drama",
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
       "tmdb_id": "763329",
       "imdb_id": "tt13453006",
@@ -12346,7 +13106,7 @@
       "decade": 2020,
       "runtime": 159,
       "size": 42101625495,
-      "plot": "In a world where humanity has abandoned dreams in exchange for eternal life, those who continue to dream disrupt the flow of time. A woman gifted with the ability to distinguish truth from illusion is tasked with awakening them. Among them is a mysterious, monstrous man carrying a film projector on his back. Taking pity on him, she enters his dream world, determined to uncover the truth that lies hidden within.",
+      "plot": "In a world where humanity has lost the ability to dream in exchange for eternal life, one creature remains entranced by the fading illusions of the dreamworld. This monster, adrift in reverie, clings to visions no one else can see - until a woman appears. As she allows him to dream one final time, his life of different identities is replayed as they journey through his century of existence.",
       "tagline": "",
       "directors": [
         "Bi Gan"
@@ -12360,7 +13120,7 @@
       "imdb_id": "tt29002950",
       "rating": 7.2,
       "poster": "/assets/images/movies/resurrection-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/sbmHT55N2aIwctQEY1pWOwRrxK0.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/gry8VX2ssomFFv0ogcmlv3ZGUWd.jpg"
     },
     {
       "slug": "the-return-2003",
@@ -12373,7 +13133,7 @@
       "plot": "Two young brothers in contemporary Russia are reunited with a father they know only from an old photograph after his sudden return from a long absence. With their mother’s reluctant consent, they set out on a remote trip that quickly becomes an uneasy test of authority, trust, and masculinity. As the journey moves deeper into the wilderness, the fragile bonds between father and sons are pushed to their limits.",
       "tagline": "",
       "directors": [
-        "Andrey Zvyagintsev"
+        "Andrei Zvyagintsev"
       ],
       "genres": [
         "Drama",
@@ -12522,7 +13282,7 @@
       ],
       "tmdb_id": "84330",
       "imdb_id": "tt2085910",
-      "rating": 6.2,
+      "rating": 6.1,
       "poster": "/assets/images/movies/room-237-2012.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/pYxLP0MWvhMG1Sx852N2PT8F3zf.jpg"
     },
@@ -12593,7 +13353,7 @@
       "imdb_id": "tt0073650",
       "rating": 5.8,
       "poster": "/assets/images/movies/salo-or-the-120-days-of-sodom-1976.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/wP1wgntZ6VIja8hprxV6UKdQugk.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/agwkvkJTJrpRlheTn1Qe1qEgJh4.jpg"
     },
     {
       "slug": "sansho-the-bailiff-1954",
@@ -12615,7 +13375,7 @@
       "imdb_id": "tt0047445",
       "rating": 8.3,
       "poster": "/assets/images/movies/sansho-the-bailiff-1954.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/7m8b1YwEeK8NeMkiSbPY8CMJx6a.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/wJfbBUiJH8C9PTAunn11Ms4KN8h.jpg"
     },
     {
       "slug": "santa-sangre-1989",
@@ -12659,9 +13419,32 @@
       ],
       "tmdb_id": "31414",
       "imdb_id": "tt0111341",
-      "rating": 8.2,
+      "rating": 8.1,
       "poster": "/assets/images/movies/satantango-1994.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/5a4Gmk2HNeefI4Rmwdmbyoy79oy.jpg"
+    },
+    {
+      "slug": "scanners-1981",
+      "title": "Scanners",
+      "sorttitle": "scanners",
+      "year": 1981,
+      "decade": 1980,
+      "runtime": 103,
+      "size": 77029185460,
+      "plot": "A scientist trains a man with an advanced telepathic ability called 'scanning' to stop a dangerous Scanner with extraordinary psychic powers from waging war against non-Scanners.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "tmdb_id": "9538",
+      "imdb_id": "tt0081455",
+      "rating": 6.7,
+      "poster": "/assets/images/movies/scanners-1981.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/1qxQvGJXlkFRqfGallca9DXmynS.jpg"
     },
     {
       "slug": "scarface-1983",
@@ -12712,6 +13495,30 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/zb6fM1CX41D9rF9hdgclu0peUmy.jpg"
     },
     {
+      "slug": "scream-1996",
+      "title": "Scream",
+      "sorttitle": "scream",
+      "year": 1996,
+      "decade": 1990,
+      "runtime": 112,
+      "size": 52134841922,
+      "plot": "A year after the murder of her mother, a teenage girl is terrorized by a masked killer who targets her and her friends by using scary movies as part of a deadly game.",
+      "tagline": "",
+      "directors": [
+        "Wes Craven"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "tmdb_id": "4232",
+      "imdb_id": "tt0117571",
+      "rating": 7.5,
+      "poster": "/assets/images/movies/scream-1996.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg"
+    },
+    {
       "slug": "the-searchers-1956",
       "title": "The Searchers",
       "sorttitle": "searchers",
@@ -12731,7 +13538,7 @@
       "imdb_id": "tt0049730",
       "rating": 7.8,
       "poster": "/assets/images/movies/the-searchers-1956.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/fik1HN9kxpD4CtEOXA4WUruwsg1.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/gQpNejv8i1MUasARDIHAJ7wdBMu.jpg"
     },
     {
       "slug": "seasons-2016",
@@ -12796,14 +13603,13 @@
         "Joachim Trier"
       ],
       "genres": [
-        "Drama",
-        "Comedy"
+        "Drama"
       ],
       "tmdb_id": "1124566",
       "imdb_id": "tt27714581",
       "rating": 7.7,
       "poster": "/assets/images/movies/sentimental-value-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/oLgtpxK4aGZ7S8aiE3rDwahqkL2.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/o6c4TQsnZilCFuQExQuRkF2letr.jpg"
     },
     {
       "slug": "a-separation-2011",
@@ -12835,7 +13641,7 @@
       "decade": 2000,
       "runtime": 106,
       "size": 25012255699,
-      "plot": "It is 1967, and Larry Gopnik, a physics professor at a quiet Midwestern university, has just been informed by his wife Judith that she is leaving him. She has fallen in love with one of his more pompous acquaintances Sy Ableman.",
+      "plot": "It is 1967, and Larry Gopnik, a physics professor at a quiet Midwestern university, has just been informed by his wife Judith that she is leaving him. He scrambles to find a semblance of meaning as he loses control of nearly every aspect of his life.",
       "tagline": "",
       "directors": [
         "Ethan Coen",
@@ -12881,7 +13687,7 @@
       "year": 2001,
       "decade": 2000,
       "runtime": 89,
-      "size": 20877956935,
+      "size": 63097856936,
       "plot": "Ex-safecracker Gal Dove has served his time behind bars and is blissfully retired to a Spanish villa paradise with a wife he adores. The idyll is shattered by the arrival of his nemesis Don Logan, intent on persuading Gal to return to London for one last big job.",
       "tagline": "",
       "directors": [
@@ -12929,7 +13735,7 @@
       "decade": 1980,
       "runtime": 103,
       "size": 57850497953,
-      "plot": "In 1937 Shanghai, a soldier and a young woman have an awkward meet-cute in darkness under a bridge as they seek refuge during a bomb raid. Ten years later, the soldier, now a burgeoning songwriter and tuba-player in a marching band, is back in town desperately searching for his would-be soulmate. As fate would have it they end up living in the same building unbeknownst to each other. Through a series of mishaps, he mistakes her new ingénue roommate for his love interest and wacky love triangle hijinks ensue.",
+      "plot": "In 1937 Shanghai, a soldier and a young woman have an awkward meet-cute in darkness under a bridge as they seek refuge during a bomb raid. Ten years later, the soldier, now a burgeoning songwriter and tuba player in a marching band, is back in town desperately searching for his would-be soulmate. As fate would have it, they end up living in the same building, unbeknownst to each other.",
       "tagline": "",
       "directors": [
         "Tsui Hark"
@@ -12959,7 +13765,8 @@
       ],
       "genres": [
         "Action",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
       "tmdb_id": "11770",
       "imdb_id": "tt0286112",
@@ -12991,6 +13798,52 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/cK1e6u74LP4FZm0OYVn87JNnNmi.jpg"
     },
     {
+      "slug": "the-shining-1980",
+      "title": "The Shining",
+      "sorttitle": "shining",
+      "year": 1980,
+      "decade": 1980,
+      "runtime": 144,
+      "size": 85233826556,
+      "plot": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "tagline": "",
+      "directors": [
+        "Stanley Kubrick"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "tmdb_id": "694",
+      "imdb_id": "tt0081505",
+      "rating": 8.4,
+      "poster": "/assets/images/movies/the-shining-1980.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg"
+    },
+    {
+      "slug": "shivers-1975",
+      "title": "Shivers",
+      "sorttitle": "shivers",
+      "year": 1975,
+      "decade": 1970,
+      "runtime": 88,
+      "size": 17899600878,
+      "plot": "The residents of a suburban high-rise apartment building are infected by parasites that turn them into mindless nymphomaniac fiends.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "tmdb_id": "27429",
+      "imdb_id": "tt0073705",
+      "rating": 6.3,
+      "poster": "/assets/images/movies/shivers-1975.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/kOdGX8i7UIBkfEBnyshQjb17t7Q.jpg"
+    },
+    {
       "slug": "short-cuts-1993",
       "title": "Short Cuts",
       "sorttitle": "short cuts",
@@ -13011,7 +13864,7 @@
       "imdb_id": "tt0108122",
       "rating": 7.6,
       "poster": "/assets/images/movies/short-cuts-1993.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/a0OjGWE9ru1OlKLBujbz3mAYYxU.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/j44XhCxpLTi8WnrX52H83Z86ovG.jpg"
     },
     {
       "slug": "showgirls-1995",
@@ -13057,7 +13910,7 @@
       "imdb_id": "tt0102926",
       "rating": 8.6,
       "poster": "/assets/images/movies/the-silence-of-the-lambs-1991.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/aYcnDyLMnpKce1FOYUpZrXtgUye.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg"
     },
     {
       "slug": "singin-in-the-rain-1952",
@@ -13105,7 +13958,7 @@
       "imdb_id": "tt31193180",
       "rating": 7.5,
       "poster": "/assets/images/movies/sinners-2025.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/nAxGnGHOsfzufThz20zgmRwKur3.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg"
     },
     {
       "slug": "sisters-1973",
@@ -13122,8 +13975,7 @@
       ],
       "genres": [
         "Thriller",
-        "Horror",
-        "Mystery"
+        "Horror"
       ],
       "tmdb_id": "22307",
       "imdb_id": "tt0070698",
@@ -13208,14 +14060,15 @@
       "decade": 1970,
       "runtime": 122,
       "size": 86964101486,
-      "plot": "Four men from different parts of the globe, all hiding from their pasts in the same remote South American town, agree to risk their lives transporting several cases of dynamite (which is so old that it is dripping unstable nitroglycerin) across dangerous jungle terrain.",
+      "plot": "Four men from different countries flee to an impoverished South American village, Povernir, to hide from their pasts. When an oil well explodes, chaos and barbarism roam the streets. Desperate to leave, they agree to risk their lives to transport several crates of nitroglycerin across treacherous jungle terrain.",
       "tagline": "",
       "directors": [
         "William Friedkin"
       ],
       "genres": [
         "Thriller",
-        "Adventure"
+        "Adventure",
+        "Action"
       ],
       "tmdb_id": "38985",
       "imdb_id": "tt0076740",
@@ -13297,6 +14150,29 @@
       "fanart": "https://image.tmdb.org/t/p/w1280/4CLeg52cRU2hBZk2O6bvsAf57sD.jpg"
     },
     {
+      "slug": "spider-2002",
+      "title": "Spider",
+      "sorttitle": "spider",
+      "year": 2002,
+      "decade": 2000,
+      "runtime": 98,
+      "size": 75087679571,
+      "plot": "A mentally disturbed man takes residence in a halfway house. His mind gradually slips back into the realm created by his illness, where he replays a key part of his childhood.",
+      "tagline": "",
+      "directors": [
+        "David Cronenberg"
+      ],
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "tmdb_id": "9613",
+      "imdb_id": "tt0278731",
+      "rating": 6.7,
+      "poster": "/assets/images/movies/spider-2002.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/zVVYFN9OjiSn43RVYrzgCOu7y6r.jpg"
+    },
+    {
       "slug": "the-spine-of-night-2021",
       "title": "The Spine of Night",
       "sorttitle": "spine of night",
@@ -13318,7 +14194,7 @@
       ],
       "tmdb_id": "795522",
       "imdb_id": "tt3885422",
-      "rating": 6.4,
+      "rating": 6.5,
       "poster": "/assets/images/movies/the-spine-of-night-2021.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/hqS6WKgGBKZITXLCiBBIBfxvE2J.jpg"
     },
@@ -13338,13 +14214,14 @@
       "genres": [
         "Animation",
         "Family",
-        "Fantasy"
+        "Fantasy",
+        "Adventure"
       ],
       "tmdb_id": "129",
       "imdb_id": "tt0245429",
       "rating": 8.6,
       "poster": "/assets/images/movies/spirited-away-2001.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/6oaL4DP75yABrd5EbC4H2zq5ghc.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg"
     },
     {
       "slug": "splash-1984",
@@ -13368,7 +14245,7 @@
       "imdb_id": "tt0088161",
       "rating": 6.3,
       "poster": "/assets/images/movies/splash-1984.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/nvz6Bu17ipOHGHpWRm3ezpE76j2.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/wQGjjM7gbCAjh8ZvAoxBhwQ64zC.jpg"
     },
     {
       "slug": "spotlight-2015",
@@ -13377,7 +14254,7 @@
       "year": 2015,
       "decade": 2010,
       "runtime": 129,
-      "size": 33568491456,
+      "size": 85472308687,
       "plot": "The true story of how the Boston Globe uncovered the massive scandal of child molestation and cover-up within the local Catholic Archdiocese, shaking the entire Catholic Church to its core.",
       "tagline": "",
       "directors": [
@@ -13423,7 +14300,7 @@
       "decade": 2000,
       "runtime": 101,
       "size": 20374148312,
-      "plot": "Over the course of three days Ross, a college dropout addicted to crystal-meth, encounters a variety of oddball folks - including a stripper named Nikki and her boyfriend, the local meth producer, The Cook - but all he really wants to do is hook up with his old girlfriend, Amy.",
+      "plot": "Over the course of three days, Ross, a college dropout addicted to crystal-meth, encounters a variety of oddball folks – including a stripper named Nikki and her boyfriend, the local meth producer, The Cook – but all he really wants to do is hook up with his ex-girlfriend, Amy.",
       "tagline": "",
       "directors": [
         "Jonas Åkerlund"
@@ -13482,7 +14359,7 @@
       "imdb_id": "tt0079944",
       "rating": 8.0,
       "poster": "/assets/images/movies/stalker-1979.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/6yrbWzzrPp7pwz6zHdifspJk8t3.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/mCilWem3lYS16WcE5Idje5Q4lIM.jpg"
     },
     {
       "slug": "stand-by-me-1986",
@@ -13645,7 +14522,30 @@
       "imdb_id": "tt0067800",
       "rating": 7.4,
       "poster": "/assets/images/movies/straw-dogs-1971.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/uTTySGAQ092zr5TP7PqDnHuWR1W.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/8Mngxf4aE99eyDHCvGo8sfyQd9C.jpg"
+    },
+    {
+      "slug": "street-fighter-2026",
+      "title": "Street Fighter",
+      "sorttitle": "street fighter",
+      "year": 2026,
+      "decade": 2020,
+      "runtime": 120,
+      "size": 22334601061,
+      "plot": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "tagline": "",
+      "directors": [
+        "Kitao Sakurai"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "tmdb_id": "1153576",
+      "imdb_id": "tt27419420",
+      "rating": 6.1,
+      "poster": "/assets/images/movies/street-fighter-2026.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
     },
     {
       "slug": "street-fighter-ii-the-animated-movie-1994",
@@ -13750,7 +14650,8 @@
         "Dario Argento"
       ],
       "genres": [
-        "Horror"
+        "Horror",
+        "Mystery"
       ],
       "tmdb_id": "11906",
       "imdb_id": "tt0076786",
@@ -13896,7 +14797,7 @@
       "imdb_id": "tt3824458",
       "rating": 7.1,
       "poster": "/assets/images/movies/tangerine-2015.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/q18pdMKGX4wSHaT3lllt5jLjp8d.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/hSd4jgQjx6GcRAB8ScOXPjKBagC.jpg"
     },
     {
       "slug": "taste-of-cherry-1997",
@@ -14174,7 +15075,7 @@
       "imdb_id": "tt0108394",
       "rating": 7.8,
       "poster": "/assets/images/movies/three-colors-blue-1993.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/nAyUVvcdOKHmukdgGHZ7xR5er1q.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/pXvYw0QOPbHJVvwGbZfrSNY2vnB.jpg"
     },
     {
       "slug": "three-colors-red-1994",
@@ -14222,7 +15123,7 @@
       "imdb_id": "tt0111507",
       "rating": 7.6,
       "poster": "/assets/images/movies/three-colors-white-1994.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/37dhpIAmHf7xUhOI9o059sqPnm8.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/b1CVjSYinzm6tx1TGA7c75W8X9k.jpg"
     },
     {
       "slug": "three-extremes-2004",
@@ -14576,7 +15477,7 @@
       "imdb_id": "tt0114709",
       "rating": 8.3,
       "poster": "/assets/images/movies/toy-story-1995.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg"
     },
     {
       "slug": "toy-story-2-1999",
@@ -14624,7 +15525,7 @@
       "imdb_id": "tt0435761",
       "rating": 8.3,
       "poster": "/assets/images/movies/toy-story-3-2010.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/uAfhsySkr1UzQg1zdg3dZQRz9Fd.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg"
     },
     {
       "slug": "train-dreams-2025",
@@ -14680,15 +15581,16 @@
       "decade": 2000,
       "runtime": 107,
       "size": 73036393546,
-      "plot": "A group of self-absorbed actors set out to make the most expensive war film ever. After ballooning costs force the studio to cancel the movie, the frustrated director refuses to stop shooting, leading his cast into the jungles of Southeast Asia, where they encounter real bad guys.",
+      "plot": "A group of self-absorbed actors set out to make the most expensive war film ever. When budgets skyrocket and schedules fall far behind, the director tries to save the production by leading his cast into the jungles of Southeast Asia, where they inadvertently encounter real danger.",
       "tagline": "",
       "directors": [
         "Ben Stiller"
       ],
       "genres": [
-        "Action",
         "Comedy",
-        "War"
+        "War",
+        "Action",
+        "Adventure"
       ],
       "tmdb_id": "7446",
       "imdb_id": "tt0942385",
@@ -14878,7 +15780,9 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Horror"
+        "Horror",
+        "Action",
+        "Drama"
       ],
       "tmdb_id": "15999",
       "imdb_id": "tt0216651",
@@ -14953,9 +15857,32 @@
       ],
       "tmdb_id": "837",
       "imdb_id": "tt0086541",
-      "rating": 7.2,
+      "rating": 7.1,
       "poster": "/assets/images/movies/videodrome-1983.webp",
       "fanart": "https://image.tmdb.org/t/p/w1280/eBS1nvaQ7BMdsSlkoLyKapf0FEY.jpg"
+    },
+    {
+      "slug": "the-virgin-suicides-2000",
+      "title": "The Virgin Suicides",
+      "sorttitle": "virgin suicides",
+      "year": 2000,
+      "decade": 2000,
+      "runtime": 97,
+      "size": 66693630527,
+      "plot": "A group of male friends become obsessed with five mysterious sisters who are sheltered by their strict, religious parents.",
+      "tagline": "",
+      "directors": [
+        "Sofia Coppola"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tmdb_id": "1443",
+      "imdb_id": "tt0159097",
+      "rating": 7.2,
+      "poster": "/assets/images/movies/the-virgin-suicides-2000.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/6b6UpsOXmjO8mJKYsGTG9HW49CN.jpg"
     },
     {
       "slug": "the-voice-of-hind-rajab-2025",
@@ -15010,7 +15937,7 @@
       "sorttitle": "wages of fear",
       "year": 1953,
       "decade": 1950,
-      "runtime": 154,
+      "runtime": 148,
       "size": 81283964289,
       "plot": "In a run-down South American town, four men are paid to drive trucks loaded with nitroglycerin into the jungle through to the oil field. Friendships are tested and rivalries develop as they embark upon the perilous journey.",
       "tagline": "",
@@ -15026,7 +15953,7 @@
       "imdb_id": "tt0046268",
       "rating": 8.1,
       "poster": "/assets/images/movies/the-wages-of-fear-1953.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/hTP6H7sNlWXdGxAciXQSjNJ1ob7.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/pYj2esro7xK6uqt7Kjk3Jicjigr.jpg"
     },
     {
       "slug": "walkabout-1971",
@@ -15067,7 +15994,7 @@
       "genres": [
         "Drama",
         "History",
-        "Western"
+        "War"
       ],
       "tmdb_id": "28448",
       "imdb_id": "tt0096409",
@@ -15121,7 +16048,7 @@
       "imdb_id": "tt0087544",
       "rating": 8.0,
       "poster": "/assets/images/movies/nausicaa-of-the-valley-of-the-wind-1984.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/ulVUa2MvnJAjAeRt7h23FFJVRKH.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/z2jsAbXWGdJvadhovznjGg33VND.jpg"
     },
     {
       "slug": "weapons-2025",
@@ -15129,7 +16056,7 @@
       "sorttitle": "weapons",
       "year": 2025,
       "decade": 2020,
-      "runtime": 129,
+      "runtime": 128,
       "size": 80190696296,
       "plot": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
       "tagline": "",
@@ -15201,7 +16128,7 @@
       "year": 1990,
       "decade": 1990,
       "runtime": 125,
-      "size": 38614254836,
+      "size": 92227669110,
       "plot": "Young lovers Sailor and Lula hit the road to start a new life together away from the wrath of Lula’s deranged, disapproving mother, who has hired a team of hitmen to cut the lovers’ surreal honeymoon short.",
       "tagline": "",
       "directors": [
@@ -15216,7 +16143,7 @@
       "imdb_id": "tt0100935",
       "rating": 7.2,
       "poster": "/assets/images/movies/wild-at-heart-1990.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/6xJ2odkMFmO2LptVUBR8t8wBldQ.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/gy4RzOcJsRpJXOnZ7bWJEbE9UZ2.jpg"
     },
     {
       "slug": "the-wild-bunch-1969",
@@ -15273,7 +16200,7 @@
       "decade": 1950,
       "runtime": 91,
       "size": 25069810018,
-      "plot": "Crotchety retired doctor Isak Borg travels from Stockholm to Lund, Sweden, with his pregnant and unhappy daughter-in-law, Marianne, in order to receive an honorary degree from his alma mater. Along the way, they encounter a series of hitchhikers, each of whom causes the elderly doctor to muse upon the pleasures and failures of his own life. These include the vivacious young Sara, a dead ringer for the doctor's own first love.",
+      "plot": "Crotchety retired doctor Isak Borg travels from Stockholm to Lund, Sweden, with his unhappy daughter-in-law, Marianne, in order to receive an honorary degree from his alma mater. Along the way, they encounter a series of hitchhikers, each of whom causes the elderly doctor to muse upon the pleasures and failures of his own life. These include the vivacious young Sara, a dead ringer for the doctor's own first love.",
       "tagline": "",
       "directors": [
         "Ingmar Bergman"
@@ -15310,7 +16237,7 @@
       "imdb_id": "tt2013293",
       "rating": 7.8,
       "poster": "/assets/images/movies/the-wind-rises-2013.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/oTzps90guRdPVkUw7CmErG4nLDX.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/938lqhAQaO3hmLg44VbUR7OqlMs.jpg"
     },
     {
       "slug": "wings-of-desire-1987",
@@ -15498,7 +16425,7 @@
       "imdb_id": "tt0245574",
       "rating": 7.7,
       "poster": "/assets/images/movies/y-tu-mama-tambien-2001.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/7aW9IZjpsoTXYEARlnOvTtl6EBr.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/orIxqUMEcU3DT7qCs16Si8KWjBO.jpg"
     },
     {
       "slug": "yi-yi-2000",
@@ -15520,7 +16447,30 @@
       "imdb_id": "tt0244316",
       "rating": 8.1,
       "poster": "/assets/images/movies/yi-yi-2000.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/x903dx8Km6XNLFEmvbXc98vePSV.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/tAwgmXKnQ6WVczwcIq5LKFr0LDb.jpg"
+    },
+    {
+      "slug": "you-can-see-everything-2026",
+      "title": "You Can See Everything",
+      "sorttitle": "you can see everything",
+      "year": 2026,
+      "decade": 2020,
+      "runtime": 175,
+      "size": 20247063071,
+      "plot": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "tagline": "",
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "genres": [
+        "Documentary"
+      ],
+      "tmdb_id": "1765072",
+      "imdb_id": "tt45368240",
+      "rating": 8.9,
+      "poster": "/assets/images/movies/you-can-see-everything-2026.webp",
+      "fanart": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
       "slug": "you-were-never-really-here-2017",
@@ -15589,7 +16539,7 @@
       "imdb_id": "tt0072431",
       "rating": 8.0,
       "poster": "/assets/images/movies/young-frankenstein-1974.webp",
-      "fanart": "https://image.tmdb.org/t/p/w1280/rsI82F7DadIQcrZyPbuwmkhN5ty.jpg"
+      "fanart": "https://image.tmdb.org/t/p/w1280/nqwQwxnxX5UO2vxAyWF3N0usRS6.jpg"
     },
     {
       "slug": "zodiac-2007",
@@ -15599,7 +16549,7 @@
       "decade": 2000,
       "runtime": 157,
       "size": 92031425600,
-      "plot": "The story follows the manhunt for the Zodiac Killer, a serial killer who terrorized the San Francisco Bay Area during the late 1960s and early 1970s, taunting police with letters, bloodstained clothing, and ciphers mailed to newspapers.",
+      "plot": "Police conduct a manhunt for the Zodiac Killer, a serial killer who terrorized the San Francisco Bay Area during the late 1960s and early 1970s, taunting police with letters, bloodstained clothing, and ciphers mailed to newspapers.",
       "tagline": "",
       "directors": [
         "David Fincher"
