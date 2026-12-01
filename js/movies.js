@@ -44,7 +44,7 @@
 
   ListPage({
     fields: ['sort', 'director', 'genre', 'decade', 'view', 'rows'],
-    defaults: { sort: 'year-desc', view: 'grid' },
+    defaults: { sort: 'director', view: 'grid', rows: '1' },
     layoutFields: ['sort', 'view', 'rows'],
     storageKey: 'movies-view',
     onFilter: function() { if (dialog.open) dialog.close(); },

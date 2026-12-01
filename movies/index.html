@@ -22,8 +22,8 @@ permalink: /movies/
         <input type="radio" name="view" value="list" form="lists-toolbar">
         <span><svg class="lists-view__icon" viewBox="0 0 12 12" aria-hidden="true"><rect x="0" y="0.5" width="12" height="2"/><rect x="0" y="5" width="12" height="2"/><rect x="0" y="9.5" width="12" height="2"/></svg>List</span>
       </label>
-      <label class="lists-view__option lists-view__option--rows" id="movies-rows" hidden>
-        <input type="checkbox" name="rows" value="1" form="lists-toolbar">
+      <label class="lists-view__option lists-view__option--rows" id="movies-rows">
+        <input type="checkbox" name="rows" value="1" form="lists-toolbar" checked>
         <span><svg class="lists-view__icon" viewBox="0 0 12 12" aria-hidden="true"><rect x="0" y="0" width="12" height="5"/><rect x="0" y="7" width="5" height="5"/><rect x="7" y="7" width="5" height="5"/></svg>Rows</span>
       </label>
     </div>
@@ -36,7 +36,7 @@ permalink: /movies/
         <option value="year-desc">Year ↓</option>
         <option value="year-asc">Year ↑</option>
         <option value="title">Title A–Z</option>
-        <option value="director">Director</option>
+        <option value="director" selected>Director</option>
       </select>
     </label>
     <label class="lists-toolbar__field">

@@ -64,7 +64,11 @@ window.ListPage = function(opts) {
     var params = new URLSearchParams();
     fields.forEach(function(f) {
       var def = defaults[f] || '';
-      if (s[f] && s[f] !== def) params.set(f, s[f]);
+      if (s[f] === def) return;
+      // A checkbox that's on by default needs an explicit "off" (rows=0),
+      // or reloading the URL would check it again.
+      if (s[f]) params.set(f, s[f]);
+      else if (form.elements[f].type === 'checkbox') params.set(f, '0');
     });
     var qs = params.toString();
     history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
