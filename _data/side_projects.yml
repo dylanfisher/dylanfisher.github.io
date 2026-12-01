@@ -1,0 +1,170 @@
+# Personal/side projects shown as quiet in-between rows on the home page.
+# Dates place each one chronologically among the client projects in _posts:
+# a repo's creation date, or the release date for a milestone version.
+# The title links to `url` (a dedicated site) if set, otherwise to `github`.
+#
+# Excluded: decided not to list these, so don't re-add them when syncing
+# with GitHub. Repo names:
+#   musicplayer, electronic-paper-display, sukha, letterboxd-radarr-sync-tui,
+#   adi2-mac-controller, pi-air-quality, ambient-studio
+
+# 2026
+- title: Web Audio Base
+  date: 2026-11-15
+  github: https://github.com/dylanfisher/web-audio-base
+  description: a foundation for browser audio apps
+- title: Music Recommender
+  date: 2026-11-08
+  github: https://github.com/dylanfisher/music-recommender
+  description: Discogs album recommendations
+- title: Self-Writing Website
+  date: 2026-11-04
+  url: https://llm.dylanfisher.com
+  github: https://github.com/dylanfisher/self-writing-website
+  description: a page that rewrites itself
+- title: MenuMeters
+  date: 2026-11-02
+  github: https://github.com/dylanfisher/menumeters
+  description: lightweight macOS menu bar system meters
+- title: Simple Spotlight
+  date: 2026-10-31
+  github: https://github.com/dylanfisher/simple-spotlight
+  description: a minimal Spotlight replacement
+- title: Music Player
+  date: 2026-10-30
+  github: https://github.com/dylanfisher/music-player
+  description: a macOS player for hi-res and DSD audio
+- title: Photo Screensaver
+  date: 2026-10-30
+  github: https://github.com/dylanfisher/photo-screensaver
+  description: a menu bar slideshow of a NAS photo library
+- title: Searcher
+  date: 2026-10-20
+  github: https://github.com/dylanfisher/searcher
+  description: a keyboard-driven file manager for macOS
+- title: NFO Hero
+  date: 2026-10-17
+  github: https://github.com/dylanfisher/nfo-hero
+  description: a fast NFO viewer for macOS
+- title: Transport Fever 3 Mods
+  date: 2026-10-08
+  github: https://github.com/dylanfisher/tf3-mods
+  description: a Transport Fever 3 mod collection
+- title: Sublime Agent Overview
+  date: 2026-09-23
+  github: https://github.com/dylanfisher/sublime-agent-overview
+  description: live AI coding agent activity in Sublime Text
+- title: Mulch
+  date: 2026-08-12
+  url: https://mulch.dylanfisher.com/
+  github: https://github.com/dylanfisher/mulch
+  description: a browser-based audio looping instrument
+- title: Agentic Starter Kit
+  date: 2026-08-11
+  github: https://github.com/dylanfisher/agentic-starter-kit
+  description: a foundation for projects built with AI agents
+- title: Boxd Club
+  date: 2026-08-09
+  url: https://boxd.dylanfisher.com
+  github: https://github.com/dylanfisher/boxd-club
+  description: a private movie picker for small groups
+- title: Claude MIDI Twister
+  date: 2026-07-24
+  url: https://www.dylanfisher.com/claude-midi-twister/
+  github: https://github.com/dylanfisher/claude-midi-twister
+  description: a coding agent visualizer on a MIDI controller
+- title: 5andbox
+  date: 2026-07-21
+  github: https://github.com/dylanfisher/5andbox
+  description: Major update
+- title: WP Field Migrator
+  date: 2026-04-01
+  github: https://github.com/dylanfisher/wp-field-migrator
+  description: a WordPress GUI for migrating fields
+- title: Loop Loop Loop
+  date: 2026-01-16
+  url: https://loop.dylanfisher.com/
+  github: https://github.com/dylanfisher/loop-loop-loop
+  description: a live looping and mutation instrument
+
+# 2025
+- title: WP Vimeo Media Sync
+  date: 2025-12-20
+  github: https://github.com/dylanfisher/wp-vimeo-media-sync
+  description: syncs WordPress videos with Vimeo
+
+# 2024
+- title: Sounds
+  date: 2024-09-06
+  url: https://sounds.dylanfisher.com/
+  github: https://github.com/dylanfisher/sounds
+  description: is it music?
+
+# 2023
+- title: Lumberyard
+  date: 2023-04-23
+  github: https://github.com/dylanfisher/lumberyard
+  description: a very basic starter theme for Shopify
+- title: Photos
+  date: 2023-01-18
+  url: https://photos.dylanfisher.com/
+  description: a photo blog
+
+# 2022
+- title: 5andbox
+  date: 2022-10-01
+  github: https://github.com/dylanfisher/5andbox
+  description: Major update
+- title: Forest Feed
+  date: 2022-03-01
+  github: https://github.com/dylanfisher/forest-feed
+  description: syncs Instagram with a Forest site
+- title: Forest
+  date: 2022-01-11
+  github: https://github.com/dylanfisher/forest
+  description: Version 3
+
+# 2021
+- title: Forest Vimeo
+  date: 2021-05-26
+  github: https://github.com/dylanfisher/forest-vimeo
+  description: syncs Forest video uploads to Vimeo
+
+# 2020
+- title: Forest Shopify
+  date: 2020-11-29
+  github: https://github.com/dylanfisher/forest-shopify
+  description: syncs a Shopify store with a Forest site
+- title: Forest
+  date: 2020-05-29
+  github: https://github.com/dylanfisher/forest
+  description: Version 2
+- title: 5andbox
+  date: 2020-04-22
+  github: https://github.com/dylanfisher/5andbox
+  description: Major update
+
+# 2018
+- title: Forest Assets
+  date: 2018-06-30
+  github: https://github.com/dylanfisher/forest-assets
+  description: an opinionated CSS and JS frontend starter kit
+
+# 2017
+- title: Forest
+  date: 2017-01-07
+  github: https://github.com/dylanfisher/forest
+  description: a Ruby on Rails CMS
+
+# 2016
+- title: 5andbox
+  date: 2016-02-07
+  github: https://github.com/dylanfisher/5andbox
+  description: Major update
+
+
+# 2014
+- title: 5andbox
+  date: 2014-01-10
+  github: https://github.com/dylanfisher/5andbox
+  description: a WordPress starter kit

@@ -9,9 +9,10 @@
 title: Dylan Fisher
 email: hi@dylanfisher.com
 description: >
-  Dylan Fisher is a full stack web developer specializing in Ruby on Rails, Wordpress and Shopify development.
-  He is a partner at <span class='labud-link-wrapper'><a href='https://www.labud.nyc/'>Labud</a></span> and former
-  adjunct professor at Parsons School of Design.
+  Hi, I'm a creative technologist and full stack developer with a background in fine art and a love for
+  problem solving. I build websites, platforms and tools for museums, universities, media companies and
+  artists, and make my own software on the side. Lately I favor building web apps in Ruby on Rails,
+  with Inertia.js for a modern frontend.
 baseurl: ""
 url: "http://dylanfisher.github.io/"
 twitter_username: xverdxse

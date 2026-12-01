@@ -2,6 +2,15 @@
 layout: default
 ---
 
+{% comment %}
+  Client projects from _posts, with side projects from
+  _data/side_projects.yml slotted in chronologically as quieter rows
+  (see .archive__row--aside).
+{% endcomment %}
+
+{% assign side_projects = site.data.side_projects | sort: "date" | reverse %}
+{% assign previous_post_day = nil %}
+
 <div class="home container-fluid">
 
   {% include about.html %}
@@ -10,10 +19,24 @@ layout: default
     <div class="post-list list--blank">
       {% for post in site.posts %}
         {% assign title_link = nil %}
-        {% unless previous_post_year %}
-          {% assign previous_post_year = nil %}
-        {% endunless %}
         {% assign post_year = post.date | date: "%Y" %}
+        {% assign post_day = post.date | date: "%Y%m%d" %}
+
+        {% comment %} Side projects newer than this post (and not already shown) come first. {% endcomment %}
+        {% for side in side_projects %}
+          {% assign side_day = side.date | date: "%Y%m%d" %}
+          {% if side_day > post_day %}
+            {% if previous_post_day == nil or side_day <= previous_post_day %}
+              {% assign side_year = side.date | date: "%Y" %}
+              {% if previous_post_year != side_year %}
+                <hr class="section-divider">
+                {% assign previous_post_year = side_year %}
+              {% endif %}
+              {% include side_project_row.html side=side %}
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+
         {% if previous_post_year != post_year %}
           <hr class="section-divider">
           {% assign previous_post_year = post_year %}
@@ -53,7 +76,21 @@ layout: default
             {% endif %}
           </div>
         </div>
+        {% assign previous_post_day = post_day %}
       {% endfor %}
-      </div>
+
+      {% comment %} Side projects older than every post. {% endcomment %}
+      {% for side in side_projects %}
+        {% assign side_day = side.date | date: "%Y%m%d" %}
+        {% if side_day <= previous_post_day %}
+          {% assign side_year = side.date | date: "%Y" %}
+          {% if previous_post_year != side_year %}
+            <hr class="section-divider">
+            {% assign previous_post_year = side_year %}
+          {% endif %}
+          {% include side_project_row.html side=side %}
+        {% endif %}
+      {% endfor %}
+    </div>
   </section>
 </div>

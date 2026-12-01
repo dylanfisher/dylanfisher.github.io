@@ -1,4 +1,10 @@
 <section class="section--about">
-  <p>{{ site.description }}</p>
+  <p>{{ site.description }} <button type="button" class="about__more-toggle" aria-expanded="false" aria-controls="about-more" hidden>[more]</button></p>
+  <div class="about__more" id="about-more" hidden>
+    <p>I specialize in turning static design mockups into fully realized sites backed by custom content management systems, and teach clients to run them on their own long after launch. My work is grounded in performance, accessibility (WCAG), search engine optimization and web best practices.</p>
+    <p>I also manage the infrastructure behind the sites I build, including AWS (S3, CloudFront, SES), Heroku, Shopify and WP Engine, and handle DNS for hundreds of domains. Along the way I&rsquo;ve integrated with CRMs, GraphQL and REST APIs, OAuth and SSO, custom analytics and ecommerce tracking, and Apple publishing for Books, EPUBs and podcasts.</p>
+    <p>My own projects range from browser-based audio instruments to native macOS apps, most of them open source on <a href="https://github.com/dylanfisher">GitHub</a>. I&rsquo;m a partner at <span class="labud-link-wrapper"><a href="https://www.labud.nyc/">Labud</a></span> and a former adjunct professor at Parsons School of Design.</p>
+    <p>I&rsquo;m always interested in meeting new people and taking on new projects, so please <a href="mailto:{{ site.email }}">reach out</a>!</p>
+  </div>
   <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
 </section>

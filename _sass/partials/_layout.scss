@@ -84,6 +84,28 @@ section,
   margin-bottom: 1.5rem;
 }
 
+// Inline [more]/[less] button after the intro (see main.js)
+.about__more-toggle {
+  font: inherit;
+  color: #878787;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:hover {
+    color: blue;
+  }
+
+  &:focus-visible {
+    outline: 1px solid blue;
+  }
+}
+
 .section--notes {
   margin-top: 1.5rem;
 }
@@ -130,6 +152,24 @@ img {
 .archive__col {
   @include font--sans__regular;
   font-size: 16px;
+}
+
+// Side projects slotted between client work (index.html)
+// No gap within a run of consecutive side-project rows
+.archive__row--aside:has(+ .archive__row--aside) {
+  margin-bottom: 0;
+}
+
+.archive__aside {
+  color: #878787;
+
+  a {
+    color: inherit;
+
+    &:hover {
+      color: blue; // match the site-wide link hover in base/_ui.scss
+    }
+  }
 }
 
 .archive__col__post-link__indicator {

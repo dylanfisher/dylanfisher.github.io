@@ -1,0 +1,12 @@
+{% assign side_link = include.side.url | default: include.side.github %}
+<div class="row archive__row archive__row--aside">
+  <div class="col-sm-4 col-sm-offset-1 archive__col archive__aside">
+    {% if side_link %}<a href="{{ side_link }}" class="archive__aside__title">{{ include.side.title }}</a>{% else %}<span class="archive__aside__title">{{ include.side.title }}</span>{% endif %}
+  </div>
+  <div class="col-sm-4 archive__col archive__aside archive__aside__description">
+    {{ include.side.description }}
+  </div>
+  <div class="col-sm-3 archive__col archive__aside archive__aside__label">
+    self-initiated
+  </div>
+</div>
